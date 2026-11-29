@@ -50,26 +50,26 @@
   "bias": "up",
   "bias_th": "เอียงขึ้นเหนือ R1",
   "bias_en": "Tilt up, above R1",
-  "atr": 5.6,
+  "atr": 4.7,
   "approach": "from_above",
-  "updated": "2026-11-29T01:41:22.608786+07:00",
-  "updated_th": "29 พ.ย. 2026 01:41:22 น. เวลาไทย",
-  "updated_en": "29 Nov 2026 01:41:22 Bangkok",
+  "updated": "2026-11-29T07:03:00.224152+07:00",
+  "updated_th": "29 พ.ย. 2026 07:03:00 น. เวลาไทย",
+  "updated_en": "29 Nov 2026 07:03:00 Bangkok",
   "disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "disclaimer_en": "Education only — not investment advice. Always use a stop loss.",
   "spot_source": "swissquote",
   "trigger_zone": "entry",
   "demand_zone": {
-    "low": 3560.4,
-    "high": 3572.6,
+    "low": 3565.2,
+    "high": 3577.4,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งซื้อ",
     "source_en": "bullish order block",
     "mitigated": false
   },
   "supply_zone": {
-    "low": 3718.5,
-    "high": 3741.6,
+    "low": 3723.3,
+    "high": 3746.4,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งขาย",
     "source_en": "bearish order block",
@@ -172,11 +172,11 @@
       "label_en": "Cancel if price trades below 3,633.8"
     },
     {
-      "price": 3741.6,
-      "low": 3718.5,
-      "high": 3741.6,
-      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,718.5–3,741.6",
-      "label_en": "Opposite sell area at Supply Zone 3,718.5–3,741.6"
+      "price": 3746.4,
+      "low": 3723.3,
+      "high": 3746.4,
+      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,723.3–3,746.4",
+      "label_en": "Opposite sell area at Supply Zone 3,723.3–3,746.4"
     }
   ],
   "guide_disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
@@ -184,12 +184,12 @@
   "h1": {
     "confirmed": false,
     "bar": {
-      "open_ts": 1795860000,
-      "open_iso": "2026-11-28T17:00:00+07:00",
-      "as_of_hm": "17:00",
-      "open": 3653.22,
-      "high": 3654.8,
-      "low": 3652.76,
+      "open_ts": 1795888800,
+      "open_iso": "2026-11-29T01:00:00+07:00",
+      "as_of_hm": "01:00",
+      "open": 3651.99,
+      "high": 3653.51,
+      "low": 3651.55,
       "close": 3653.49,
       "bullish": true
     },
