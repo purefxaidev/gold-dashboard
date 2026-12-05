@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 08:44",
+ "updated": "2026-12-05 16:51",
  "horizon_minutes": 240,
  "calibration": {
   "slope": 0.725,
@@ -7,57 +7,57 @@
  },
  "signals": {
   "mtf_net": {
-   "weight": 1.0823,
+   "weight": 1.0818,
    "hit": 134,
    "n": 257
   },
   "mtf_m15": {
-   "weight": 1.1242,
+   "weight": 1.1194,
    "hit": 15,
    "n": 28
   },
   "mtf_h1": {
-   "weight": 1.0717,
+   "weight": 1.0711,
    "hit": 96,
    "n": 187
   },
   "mtf_h4": {
-   "weight": 1.0737,
+   "weight": 1.0734,
    "hit": 97,
    "n": 188
   },
   "mtf_d1": {
-   "weight": 1.1326,
+   "weight": 1.1318,
    "hit": 149,
    "n": 268
   },
   "rsi_m15": {
-   "weight": 1.0127,
+   "weight": 1.0167,
    "hit": 20,
    "n": 41
   },
   "rsi_h1": {
-   "weight": 1.0508,
+   "weight": 1.0513,
    "hit": 111,
    "n": 221
   },
   "ema_h1": {
-   "weight": 1.0971,
+   "weight": 1.0966,
    "hit": 159,
    "n": 299
   },
   "smc_choch_h1": {
-   "weight": 0.9936,
+   "weight": 0.99,
    "hit": 21,
    "n": 47
   },
   "smc_bos_h1": {
-   "weight": 1.0058,
+   "weight": 1.0057,
    "hit": 22,
    "n": 47
   },
   "smc_zone": {
-   "weight": 0.9507,
+   "weight": 0.9543,
    "hit": 19,
    "n": 43
   }
