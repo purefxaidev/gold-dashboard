@@ -1,21 +1,17 @@
 {
  "timezone": "Asia/Bangkok",
- "updated_at": "2026-12-08T15:58:40Z",
- "updated_at_bkk": "2026-12-08 22:58",
- "updated_th": "8 ธ.ค. 2026 22:58 น. (เวลาไทย)",
- "updated_en": "8 Dec 2026 22:58 (Bangkok time)",
+ "updated_at": "2026-12-09T01:46:20Z",
+ "updated_at_bkk": "2026-12-09 08:46",
+ "updated_th": "9 ธ.ค. 2026 08:46 น. (เวลาไทย)",
+ "updated_en": "9 Dec 2026 08:46 (Bangkok time)",
  "dxy": {
-  "price": 104.8,
-  "change": 0.16,
-  "change_pct": 0.153,
-  "as_of": "2026-12-08",
+  "price": 104.762,
+  "change": 0.022,
+  "change_pct": 0.021,
+  "as_of": "2026-12-09",
   "source": "Yahoo Finance DX-Y.NYB (ICE US Dollar Index)",
   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
   "series": [
-   {
-    "t": "2026-08-03",
-    "c": 99.96
-   },
    {
     "t": "2026-08-04",
     "c": 99.89
@@ -370,13 +366,17 @@
    },
    {
     "t": "2026-12-08",
-    "c": 104.8
+    "c": 104.74
+   },
+   {
+    "t": "2026-12-09",
+    "c": 104.762
    }
   ]
  },
  "corr": {
-  "n20": 0.015,
-  "n60": -0.175,
+  "n20": 0.1,
+  "n60": -0.177,
   "sample_20": 20,
   "sample_60": 60,
   "method_th": "สหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน DXY กับ XAUUSD",
@@ -426,8 +426,8 @@
   "method_en": "DXY is Yahoo Finance DX-Y.NYB. Correlation is Pearson on daily log returns versus XAUUSD daily closes. The effective federal funds rate and target range come from the Federal Reserve Bank of New York. FOMC dates come from the Federal Reserve Board calendar. Odds are inferred from 30-day Fed funds futures (Yahoo ZQZ26.CBT) using the same idea as CME FedWatch: the contract prices the month's average effective rate, which is split into the current rate before the effective date (the business day after the statement) and a post-meeting rate, then allocated across 25 bp steps around the current target midpoint. This is a public-data estimate, not CME's official FedWatch tool."
  },
  "analysis": {
-  "th": "DXY แข็งค่า → กดดันทอง · ตลาดให้น้ำหนักขึ้น 0.25% 93% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
-  "en": "A firmer DXY is a headwind for gold · The funds market puts 93% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
+  "th": "DXY ทรงตัวใกล้ระดับล่าสุด · ตลาดให้น้ำหนักขึ้น 0.25% 93% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
+  "en": "DXY is little changed · The funds market puts 93% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
   "via": "rules"
  },
  "edu_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
