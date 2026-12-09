@@ -1,13 +1,13 @@
 {
  "timezone": "Asia/Bangkok",
- "updated_at": "2026-12-09T01:46:20Z",
- "updated_at_bkk": "2026-12-09 08:46",
- "updated_th": "9 ธ.ค. 2026 08:46 น. (เวลาไทย)",
- "updated_en": "9 Dec 2026 08:46 (Bangkok time)",
+ "updated_at": "2026-12-09T13:44:20Z",
+ "updated_at_bkk": "2026-12-09 20:44",
+ "updated_th": "9 ธ.ค. 2026 20:44 น. (เวลาไทย)",
+ "updated_en": "9 Dec 2026 20:44 (Bangkok time)",
  "dxy": {
-  "price": 104.762,
-  "change": 0.022,
-  "change_pct": 0.021,
+  "price": 104.61,
+  "change": -0.13,
+  "change_pct": -0.124,
   "as_of": "2026-12-09",
   "source": "Yahoo Finance DX-Y.NYB (ICE US Dollar Index)",
   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -370,13 +370,13 @@
    },
    {
     "t": "2026-12-09",
-    "c": 104.762
+    "c": 104.61
    }
   ]
  },
  "corr": {
-  "n20": 0.1,
-  "n60": -0.177,
+  "n20": 0.071,
+  "n60": -0.183,
   "sample_20": 20,
   "sample_60": 60,
   "method_th": "สหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน DXY กับ XAUUSD",
@@ -389,9 +389,9 @@
   "target_to": 4.0,
   "effr_source": "Federal Reserve Bank of New York, Effective Federal Funds Rate",
   "effr_source_url": "https://markets.newyorkfed.org/markets/reference-rates/effr",
-  "implied_month_avg": 4.07,
-  "implied_post": 4.1436,
-  "futures_price": 95.93,
+  "implied_month_avg": 4.0725,
+  "implied_post": 4.1472,
+  "futures_price": 95.9275,
   "futures_symbol": "ZQZ26.CBT",
   "futures_source": "Yahoo Finance 30-day Fed funds futures (ZQZ26.CBT)",
   "futures_source_url": "https://finance.yahoo.com/quote/ZQZ26.CBT",
@@ -411,7 +411,7 @@
     "target_mid": 4.125,
     "label_th": "ขึ้น 0.25%",
     "label_en": "25 bp hike",
-    "p": 0.926
+    "p": 0.911
    },
    {
     "action": "hike_50",
@@ -419,15 +419,15 @@
     "target_mid": 4.375,
     "label_th": "ขึ้น 0.50%",
     "label_en": "50 bp hike",
-    "p": 0.074
+    "p": 0.089
    }
   ],
   "method_th": "ดัชนี DXY จาก Yahoo Finance สัญลักษณ์ DX-Y.NYB ความสัมพันธ์คือสหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน เทียบกับ XAUUSD (แท่ง D1). อัตราดอกเบี้ยนโยบายอ้างอิงจาก Effective Federal Funds Rate และกรอบเป้าหมายของ ธนาคารกลางนิวยอร์ก วันที่ประชุม FOMC จากปฏิทินของคณะกรรมการธนาคารกลางสหรัฐฯ โอกาสขึ้น/ลดดอกเบี้ยประมาณจากราคาฟิวเจอร์ส Fed Funds 30 วัน (Yahoo ZQZ26.CBT) ด้วยวิธีเดียวกับแนวคิดของ CME FedWatch: ราคาฟิวเจอร์ส = 100 − อัตราเฉลี่ยทั้งเดือน แล้วแยกเป็นอัตราก่อนและหลังวันที่มีผล (วันทำการถัดจากวันประกาศ) จากนั้นกระจายความน่าจะเป็นบนขั้นละ 0.25 จุดรอบกลางกรอบเป้าหมายปัจจุบัน นี่เป็นการประมาณจากข้อมูลสาธารณะ ไม่ใช่ตัวเลขทางการของ CME FedWatch",
   "method_en": "DXY is Yahoo Finance DX-Y.NYB. Correlation is Pearson on daily log returns versus XAUUSD daily closes. The effective federal funds rate and target range come from the Federal Reserve Bank of New York. FOMC dates come from the Federal Reserve Board calendar. Odds are inferred from 30-day Fed funds futures (Yahoo ZQZ26.CBT) using the same idea as CME FedWatch: the contract prices the month's average effective rate, which is split into the current rate before the effective date (the business day after the statement) and a post-meeting rate, then allocated across 25 bp steps around the current target midpoint. This is a public-data estimate, not CME's official FedWatch tool."
  },
  "analysis": {
-  "th": "DXY ทรงตัวใกล้ระดับล่าสุด · ตลาดให้น้ำหนักขึ้น 0.25% 93% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
-  "en": "DXY is little changed · The funds market puts 93% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
+  "th": "DXY อ่อนค่า → หนุนทอง · ตลาดให้น้ำหนักขึ้น 0.25% 91% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
+  "en": "A softer DXY is supportive for gold · The funds market puts 91% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
   "via": "rules"
  },
  "edu_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
