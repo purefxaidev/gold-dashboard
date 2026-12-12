@@ -1,13 +1,13 @@
 {
  "timezone": "Asia/Bangkok",
- "updated_at": "2026-12-11T10:24:02Z",
- "updated_at_bkk": "2026-12-11 17:24",
- "updated_th": "11 ธ.ค. 2026 17:24 น. (เวลาไทย)",
- "updated_en": "11 Dec 2026 17:24 (Bangkok time)",
+ "updated_at": "2026-12-12T03:34:23Z",
+ "updated_at_bkk": "2026-12-12 10:34",
+ "updated_th": "12 ธ.ค. 2026 10:34 น. (เวลาไทย)",
+ "updated_en": "12 Dec 2026 10:34 (Bangkok time)",
  "dxy": {
-  "price": 105.026,
-  "change": -0.644,
-  "change_pct": -0.609,
+  "price": 105.493,
+  "change": -0.177,
+  "change_pct": -0.168,
   "as_of": "2026-12-11",
   "source": "Yahoo Finance DX-Y.NYB (ICE US Dollar Index)",
   "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -370,28 +370,28 @@
    },
    {
     "t": "2026-12-11",
-    "c": 105.026
+    "c": 105.493
    }
   ]
  },
  "corr": {
-  "n20": -0.223,
-  "n60": -0.302,
+  "n20": -0.189,
+  "n60": -0.288,
   "sample_20": 20,
   "sample_60": 60,
   "method_th": "สหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน DXY กับ XAUUSD",
   "method_en": "Pearson correlation of daily log returns, DXY vs XAUUSD"
  },
  "fed": {
-  "effr": 3.89,
-  "effr_as_of": "2026-12-09",
-  "target_from": 3.75,
-  "target_to": 4.0,
+  "effr": 4.14,
+  "effr_as_of": "2026-12-10",
+  "target_from": 4.0,
+  "target_to": 4.25,
   "effr_source": "Federal Reserve Bank of New York, Effective Federal Funds Rate",
   "effr_source_url": "https://markets.newyorkfed.org/markets/reference-rates/effr",
-  "implied_month_avg": 4.165,
-  "implied_post": 6.0213,
-  "futures_price": 95.835,
+  "implied_month_avg": 4.16,
+  "implied_post": 4.295,
+  "futures_price": 95.84,
   "futures_symbol": "ZQF27.CBT",
   "futures_source": "Yahoo Finance 30-day Fed funds futures (ZQF27.CBT)",
   "futures_source_url": "https://finance.yahoo.com/quote/ZQF27.CBT",
@@ -406,20 +406,28 @@
   },
   "probs": [
    {
-    "action": "hike_75",
-    "steps": 3,
-    "target_mid": 4.625,
-    "label_th": "ขึ้น 0.75%",
-    "label_en": "75 bp hike",
-    "p": 1
+    "action": "hold",
+    "steps": 0,
+    "target_mid": 4.125,
+    "label_th": "คงอัตรา",
+    "label_en": "Hold",
+    "p": 0.32
+   },
+   {
+    "action": "hike_25",
+    "steps": 1,
+    "target_mid": 4.375,
+    "label_th": "ขึ้น 0.25%",
+    "label_en": "25 bp hike",
+    "p": 0.68
    }
   ],
   "method_th": "ดัชนี DXY จาก Yahoo Finance สัญลักษณ์ DX-Y.NYB ความสัมพันธ์คือสหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน เทียบกับ XAUUSD (แท่ง D1). อัตราดอกเบี้ยนโยบายอ้างอิงจาก Effective Federal Funds Rate และกรอบเป้าหมายของ ธนาคารกลางนิวยอร์ก วันที่ประชุม FOMC จากปฏิทินของคณะกรรมการธนาคารกลางสหรัฐฯ โอกาสขึ้น/ลดดอกเบี้ยประมาณจากราคาฟิวเจอร์ส Fed Funds 30 วัน (Yahoo ZQF27.CBT) ด้วยวิธีเดียวกับแนวคิดของ CME FedWatch: ราคาฟิวเจอร์ส = 100 − อัตราเฉลี่ยทั้งเดือน แล้วแยกเป็นอัตราก่อนและหลังวันที่มีผล (วันทำการถัดจากวันประกาศ) จากนั้นกระจายความน่าจะเป็นบนขั้นละ 0.25 จุดรอบกลางกรอบเป้าหมายปัจจุบัน นี่เป็นการประมาณจากข้อมูลสาธารณะ ไม่ใช่ตัวเลขทางการของ CME FedWatch",
   "method_en": "DXY is Yahoo Finance DX-Y.NYB. Correlation is Pearson on daily log returns versus XAUUSD daily closes. The effective federal funds rate and target range come from the Federal Reserve Bank of New York. FOMC dates come from the Federal Reserve Board calendar. Odds are inferred from 30-day Fed funds futures (Yahoo ZQF27.CBT) using the same idea as CME FedWatch: the contract prices the month's average effective rate, which is split into the current rate before the effective date (the business day after the statement) and a post-meeting rate, then allocated across 25 bp steps around the current target midpoint. This is a public-data estimate, not CME's official FedWatch tool."
  },
  "analysis": {
-  "th": "DXY อ่อนค่า → หนุนทอง · ความสัมพันธ์ 20 วันกับทองอยู่ที่ -0.22 (ผกผันตามปกติ) · ตลาดให้น้ำหนักขึ้น 0.75% 100% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
-  "en": "A softer DXY is supportive for gold · 20-day correlation with gold is -0.22 (the usual inverse link) · The funds market puts 100% on a 75 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
+  "th": "DXY อ่อนค่า → หนุนทอง · ตลาดให้น้ำหนักขึ้น 0.25% 68% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
+  "en": "A softer DXY is supportive for gold · The funds market puts 68% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
   "via": "rules"
  },
  "edu_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
