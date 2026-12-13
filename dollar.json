@@ -1,9 +1,9 @@
 {
  "timezone": "Asia/Bangkok",
- "updated_at": "2026-12-12T18:53:48Z",
- "updated_at_bkk": "2026-12-13 01:53",
- "updated_th": "13 ธ.ค. 2026 01:53 น. (เวลาไทย)",
- "updated_en": "13 Dec 2026 01:53 (Bangkok time)",
+ "updated_at": "2026-12-13T07:51:14Z",
+ "updated_at_bkk": "2026-12-13 14:51",
+ "updated_th": "13 ธ.ค. 2026 14:51 น. (เวลาไทย)",
+ "updated_en": "13 Dec 2026 14:51 (Bangkok time)",
  "dxy": {
   "price": 105.51,
   "change": -0.16,
@@ -389,9 +389,9 @@
   "target_to": 4.25,
   "effr_source": "Federal Reserve Bank of New York, Effective Federal Funds Rate",
   "effr_source_url": "https://markets.newyorkfed.org/markets/reference-rates/effr",
-  "implied_month_avg": 4.165,
-  "implied_post": 4.3338,
-  "futures_price": 95.835,
+  "implied_month_avg": 4.16,
+  "implied_post": 4.295,
+  "futures_price": 95.84,
   "futures_symbol": "ZQF27.CBT",
   "futures_source": "Yahoo Finance 30-day Fed funds futures (ZQF27.CBT)",
   "futures_source_url": "https://finance.yahoo.com/quote/ZQF27.CBT",
@@ -411,7 +411,7 @@
     "target_mid": 4.125,
     "label_th": "คงอัตรา",
     "label_en": "Hold",
-    "p": 0.165
+    "p": 0.32
    },
    {
     "action": "hike_25",
@@ -419,15 +419,15 @@
     "target_mid": 4.375,
     "label_th": "ขึ้น 0.25%",
     "label_en": "25 bp hike",
-    "p": 0.835
+    "p": 0.68
    }
   ],
   "method_th": "ดัชนี DXY จาก Yahoo Finance สัญลักษณ์ DX-Y.NYB ความสัมพันธ์คือสหสัมพันธ์เพียร์สันของผลตอบแทนรายวัน เทียบกับ XAUUSD (แท่ง D1). อัตราดอกเบี้ยนโยบายอ้างอิงจาก Effective Federal Funds Rate และกรอบเป้าหมายของ ธนาคารกลางนิวยอร์ก วันที่ประชุม FOMC จากปฏิทินของคณะกรรมการธนาคารกลางสหรัฐฯ โอกาสขึ้น/ลดดอกเบี้ยประมาณจากราคาฟิวเจอร์ส Fed Funds 30 วัน (Yahoo ZQF27.CBT) ด้วยวิธีเดียวกับแนวคิดของ CME FedWatch: ราคาฟิวเจอร์ส = 100 − อัตราเฉลี่ยทั้งเดือน แล้วแยกเป็นอัตราก่อนและหลังวันที่มีผล (วันทำการถัดจากวันประกาศ) จากนั้นกระจายความน่าจะเป็นบนขั้นละ 0.25 จุดรอบกลางกรอบเป้าหมายปัจจุบัน นี่เป็นการประมาณจากข้อมูลสาธารณะ ไม่ใช่ตัวเลขทางการของ CME FedWatch",
   "method_en": "DXY is Yahoo Finance DX-Y.NYB. Correlation is Pearson on daily log returns versus XAUUSD daily closes. The effective federal funds rate and target range come from the Federal Reserve Bank of New York. FOMC dates come from the Federal Reserve Board calendar. Odds are inferred from 30-day Fed funds futures (Yahoo ZQF27.CBT) using the same idea as CME FedWatch: the contract prices the month's average effective rate, which is split into the current rate before the effective date (the business day after the statement) and a post-meeting rate, then allocated across 25 bp steps around the current target midpoint. This is a public-data estimate, not CME's official FedWatch tool."
  },
  "analysis": {
-  "th": "DXY อ่อนค่า → หนุนทอง · ตลาดให้น้ำหนักขึ้น 0.25% 84% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
-  "en": "A softer DXY is supportive for gold · The funds market puts 84% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
+  "th": "DXY อ่อนค่า → หนุนทอง · ตลาดให้น้ำหนักขึ้น 0.25% 68% ในการประชุมเฟดครั้งถัดไป → อาจกดดันทอง · ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
+  "en": "A softer DXY is supportive for gold · The funds market puts 68% on a 25 bp hike at the next FOMC, which can weigh on gold · For education only — not investment advice",
   "via": "rules"
  },
  "edu_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน",
