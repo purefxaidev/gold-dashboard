@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:16",
+ "updated": "2026-12-14 17:50",
  "horizon_minutes": 240,
  "calibration": {
   "slope": 0.6749999999999999,
@@ -7,59 +7,59 @@
  },
  "signals": {
   "mtf_net": {
-   "weight": 1.0751,
-   "hit": 136,
-   "n": 263
+   "weight": 1.0754,
+   "hit": 137,
+   "n": 264
   },
   "mtf_m15": {
-   "weight": 1.0961,
-   "hit": 17,
-   "n": 32
+   "weight": 1.0996,
+   "hit": 18,
+   "n": 33
   },
   "mtf_h1": {
-   "weight": 1.0596,
-   "hit": 96,
-   "n": 190
+   "weight": 1.0599,
+   "hit": 97,
+   "n": 191
   },
   "mtf_h4": {
-   "weight": 1.066,
-   "hit": 97,
-   "n": 190
+   "weight": 1.0665,
+   "hit": 98,
+   "n": 191
   },
   "mtf_d1": {
-   "weight": 1.1286,
-   "hit": 149,
-   "n": 268
+   "weight": 1.129,
+   "hit": 150,
+   "n": 269
   },
   "rsi_m15": {
-   "weight": 1.0334,
+   "weight": 1.0336,
    "hit": 22,
    "n": 45
   },
   "rsi_h1": {
-   "weight": 1.0577,
+   "weight": 1.058,
    "hit": 114,
    "n": 225
   },
   "ema_h1": {
-   "weight": 1.0934,
-   "hit": 162,
-   "n": 305
+   "weight": 1.0939,
+   "hit": 163,
+   "n": 306
   },
   "smc_choch_h1": {
-   "weight": 0.945,
-   "hit": 22,
-   "n": 53
+   "weight": 0.9453,
+   "hit": 23,
+   "n": 54
   },
   "smc_bos_h1": {
-   "weight": 1.027,
-   "hit": 26,
-   "n": 53
+   "weight": 1.0316,
+   "hit": 27,
+   "n": 54
   },
   "smc_zone": {
-   "weight": 1.0056,
-   "hit": 23,
-   "n": 48
+   "weight": 1.0116,
+   "hit": 24,
+   "n": 49
   }
  }
 }
