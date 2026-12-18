@@ -1,204 +1,106 @@
 {
   "symbol": "XAUUSD",
-  "side": "buy",
-  "side_th": "ซื้อ",
-  "side_en": "BUY",
-  "setup": "pullback",
-  "title_th": "ซื้อโซน 3,621.8–3,629.8",
-  "title_en": "BUY zone 3,621.8–3,629.8",
-  "thesis_th": "เอียงขึ้นเหนือ R1 · รอราคาย่อลงโซน 3,625.8 (R2) จึงพิจารณาซื้อ",
-  "thesis_en": "Tilt up, above R1 · Wait for a pullback into 3,625.8 (R2) before considering a buy",
-  "spot": 3636.96,
-  "entry": 3625.8,
-  "entry_low": 3621.8,
-  "entry_high": 3629.8,
-  "entry_label_th": "โซน 3,621.8–3,629.8 (R2)",
-  "entry_label_en": "Zone 3,621.8–3,629.8 (R2)",
-  "sl": 3616.2,
-  "sl_label_th": "ใต้โซนเข้าและบัฟเฟอร์ ATR",
-  "sl_label_en": "Below the entry zone and an ATR buffer",
-  "tps": [
-    {
-      "n": 1,
-      "price": 3640.8,
-      "label": "H4 R2",
-      "label_en": "H4 R2",
-      "rr": 1.56
-    },
-    {
-      "n": 2,
-      "price": 3655.0,
-      "label": "H4 R3",
-      "label_en": "H4 R3",
-      "rr": 3.03
-    },
-    {
-      "n": 3,
-      "price": 3661.2,
-      "label": "R3",
-      "label_en": "R3",
-      "rr": 3.67
-    }
-  ],
-  "invalidation": 3616.2,
-  "invalidation_th": "ยกเลิกแผนถ้าราคาลงผ่าน 3,616.2",
-  "invalidation_en": "Cancel if price trades below 3,616.2",
-  "rr_tp1": 1.56,
+  "side": "wait",
+  "side_th": "รอ",
+  "side_en": "WAIT",
+  "setup": "wait",
+  "title_th": "ยังไม่มีจุดเข้าที่ชัด",
+  "title_en": "No clear entry yet",
+  "thesis_th": "มุมมองรายวันกับสัญญาณชั่วโมงยังไม่สอดคล้อง รอราคาไปแตะระดับสำคัญก่อน",
+  "thesis_en": "Daily bias and the hourly signal do not agree. Wait for a key level.",
+  "spot": 3653.7,
+  "entry": 3605.9,
+  "entry_low": 3602.8,
+  "entry_high": 3609.0,
+  "sl": null,
+  "tps": [],
+  "invalidation": 3550.6,
+  "invalidation_th": "ยกเลิกแผนถ้าราคาผ่าน 3,550.6",
+  "invalidation_en": "Cancel if price trades through 3,550.6",
+  "trigger_th": "รอ — ยังไม่เข้าโซน · Demand 3,663.3–3,699.8 / Supply 3,645.6–3,655.2",
+  "trigger_en": "WAIT — no setup yet · Demand 3,663.3–3,699.8 / Supply 3,645.6–3,655.2",
   "timeframe": "H1–D1",
   "timeframe_th": "รายชั่วโมงถึงรายวัน",
   "timeframe_en": "H1 to daily",
   "bias": "up",
   "bias_th": "เอียงขึ้นเหนือ R1",
   "bias_en": "Tilt up, above R1",
-  "atr": 11.3,
-  "approach": "from_above",
-  "updated": "2026-12-18T22:25:13.703104+07:00",
-  "updated_th": "18 ธ.ค. 2026 22:25:13 น. เวลาไทย",
-  "updated_en": "18 Dec 2026 22:25:13 Bangkok",
+  "atr": 12.5,
+  "approach": null,
+  "updated": "2026-12-19T02:56:43.545920+07:00",
+  "updated_th": "19 ธ.ค. 2026 02:56:43 น. เวลาไทย",
+  "updated_en": "19 Dec 2026 02:56:43 Bangkok",
   "disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "disclaimer_en": "Education only — not investment advice. Always use a stop loss.",
   "spot_source": "swissquote",
-  "trigger_zone": "entry",
+  "trigger_zone": null,
   "demand_zone": {
-    "low": 3666.9,
-    "high": 3703.4,
+    "low": 3663.3,
+    "high": 3699.8,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งซื้อ",
     "source_en": "bullish order block",
     "mitigated": true
   },
   "supply_zone": {
-    "low": 3754.6,
-    "high": 3787.9,
+    "low": 3645.6,
+    "high": 3655.2,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งขาย",
     "source_en": "bearish order block",
     "mitigated": false
   },
-  "trigger_th": "BUY ที่โซนเข้า 3,621.8–3,629.8",
-  "trigger_en": "BUY at entry zone 3,621.8–3,629.8",
-  "why_th": "เอียงขึ้นเหนือ R1 · รอราคาย่อลงโซน 3,625.8 (R2) จึงพิจารณาซื้อ",
-  "why_en": "Tilt up, above R1 · Wait for a pullback into 3,625.8 (R2) before considering a buy",
+  "why_th": "มุมมองรายวันกับสัญญาณชั่วโมงยังไม่สอดคล้อง รอราคาไปแตะระดับสำคัญก่อน",
+  "why_en": "Daily bias and the hourly signal do not agree. Wait for a key level.",
   "steps_th": [
-    "รอราคาเข้า โซน 3,621.8–3,629.8",
+    "รอราคาเข้า Demand Zone 3,663.3–3,699.8",
     "เมื่อราคาอยู่ในโซนแล้ว จึงพิจารณาเข้า BUY — ไม่ไล่ถ้าราคาพุ่งพ้นโซน",
-    "วาง SL ที่ 3,616.2",
-    "ปิดบางส่วนที่ TP1 3,640.8 แล้วเลื่อน SL มาจุดเข้า 3,621.8–3,629.8",
-    "ส่วนที่เหลือดู TP2 3,655.0 และ TP3 3,661.2 — ถ้าหลุดจุดยกเลิก 3,616.2 ให้เลิกแผน"
+    "วาง SL ที่ —",
+    "ยังไม่มีเป้าที่คุ้มกับ SL — ถ้าหลุด 3,550.6 ให้เลิกแผน ไม่ต้องเข้า"
   ],
   "steps_en": [
-    "Wait for price to enter zone 3,621.8–3,629.8",
+    "Wait for price to enter Demand Zone 3,663.3–3,699.8",
     "Only then consider a BUY — do not chase if price has already left the zone",
-    "Place the stop loss at 3,616.2",
-    "Close a portion at TP1 3,640.8, then move the stop to the entry 3,621.8–3,629.8",
-    "Leave the rest for TP2 3,655.0 and TP3 3,661.2 — cancel if price goes through 3,616.2"
+    "Place the stop loss at —",
+    "There is no target that yet pays for the stop — cancel if price goes through 3,550.6, and do not enter"
   ],
   "confidence": {
-    "score": 64,
-    "label_th": "ปานกลาง",
-    "label_en": "Medium",
-    "text_th": "ปานกลาง 64%",
-    "text_en": "Medium 64%",
+    "score": 42,
+    "label_th": "ต่ำ",
+    "label_en": "Low",
+    "text_th": "ต่ำ 42%",
+    "text_en": "Low 42%",
     "note_th": "ระดับความมั่นใจจากโครงสร้างและระยะเป้า ไม่ใช่โอกาสชนะ และไม่ได้บอกผลลัพธ์ล่วงหน้า",
     "note_en": "Confidence from structure and target distance — not a win-rate, and not a promise of the outcome."
   },
-  "position": {
-    "usdthb": 34.16,
-    "contract_oz": 100,
-    "sl_distance": 9.6,
-    "rows": [
-      {
-        "capital_thb": 10000,
-        "capital_usd": 293.0,
-        "risk_pct": 1,
-        "risk_thb": 100.0,
-        "risk_usd": 2.93,
-        "sl_distance": 9.6,
-        "lots": 0.003
-      },
-      {
-        "capital_thb": 10000,
-        "capital_usd": 293.0,
-        "risk_pct": 2,
-        "risk_thb": 200.0,
-        "risk_usd": 5.85,
-        "sl_distance": 9.6,
-        "lots": 0.0061
-      },
-      {
-        "capital_thb": 50000,
-        "capital_usd": 1464.0,
-        "risk_pct": 1,
-        "risk_thb": 500.0,
-        "risk_usd": 14.64,
-        "sl_distance": 9.6,
-        "lots": 0.0152
-      },
-      {
-        "capital_thb": 50000,
-        "capital_usd": 1464.0,
-        "risk_pct": 2,
-        "risk_thb": 1000.0,
-        "risk_usd": 29.27,
-        "sl_distance": 9.6,
-        "lots": 0.0305
-      },
-      {
-        "capital_thb": 100000,
-        "capital_usd": 2927.0,
-        "risk_pct": 1,
-        "risk_thb": 1000.0,
-        "risk_usd": 29.27,
-        "sl_distance": 9.6,
-        "lots": 0.0305
-      },
-      {
-        "capital_thb": 100000,
-        "capital_usd": 2927.0,
-        "risk_pct": 2,
-        "risk_thb": 2000.0,
-        "risk_usd": 58.55,
-        "sl_distance": 9.6,
-        "lots": 0.061
-      }
-    ],
-    "note_th": "คำนวณจากความเสี่ยง 1–2% ของเงินทุน และระยะ SL · ตัวอย่างใช้มาตรฐาน 1 ล็อต = 100 ออนซ์ ขนาดจริงขึ้นกับโบรกเกอร์ · ไม่ใช่คำแนะนำให้ใช้เงินทุนนี้",
-    "note_en": "Sized from 1–2% of capital and the stop distance. Example uses a standard 1 lot = 100 oz contract; your broker may differ. This is not a recommendation to use these amounts."
-  },
+  "position": null,
   "reversal": [
     {
-      "price": 3616.2,
-      "label_th": "ยกเลิกแผนถ้าราคาลงผ่าน 3,616.2",
-      "label_en": "Cancel if price trades below 3,616.2"
-    },
-    {
-      "price": 3787.9,
-      "low": 3754.6,
-      "high": 3787.9,
-      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,754.6–3,787.9",
-      "label_en": "Opposite sell area at Supply Zone 3,754.6–3,787.9"
+      "price": 3550.6,
+      "label_th": "ยกเลิกแผนถ้าราคาผ่าน 3,550.6",
+      "label_en": "Cancel if price trades through 3,550.6"
     }
   ],
   "guide_disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "guide_disclaimer_en": "Education only — not investment advice. Always use a stop loss. Results are not guaranteed.",
   "h1": {
-    "confirmed": true,
+    "confirmed": false,
     "bar": {
-      "open_ts": 1797580800,
-      "open_iso": "2026-12-18T15:00:00+07:00",
-      "as_of_hm": "15:00",
-      "open": 3670.3,
-      "high": 3676.18,
-      "low": 3667.24,
-      "close": 3668.72,
-      "bullish": false
+      "open_ts": 1797606000,
+      "open_iso": "2026-12-18T22:00:00+07:00",
+      "as_of_hm": "22:00",
+      "open": 3632.61,
+      "high": 3638.63,
+      "low": 3627.44,
+      "close": 3637.46,
+      "bullish": true
     },
-    "note_th": "ราคากลับตัวที่ Demand Zone 3,666.9–3,703.4 นี่คือจุดกลับตัว เปลี่ยนจากลงเป็นขึ้น ให้สัญญาณ BUY",
-    "note_en": "Price reversed at Demand Zone 3,666.9–3,703.4 — this is the reversal point, turning down to up, BUY signal",
+    "note_th": "ยังรอแท่ง H1 ปิดยืนยัน (แท่งล่าสุดที่ปิด 22:00 ปิดที่ 3,637.46)",
+    "note_en": "Waiting for a confirming H1 close (last closed bar 22:00 at 3,637.46)",
     "sideways": {
       "active": false,
-      "low": 3667.2,
-      "high": 3715.9,
+      "low": 3627.4,
+      "high": 3672.6,
       "bars": 8,
       "breakout": {
         "confirmed": false,
@@ -206,17 +108,9 @@
         "note_th": "",
         "note_en": ""
       },
-      "eval_th": "ช่วง 3,667.2–3,715.9 ยังไม่เข้าเงื่อนไขไซด์เวย์"
+      "eval_th": "ช่วง 3,627.4–3,672.6 ยังไม่เข้าเงื่อนไขไซด์เวย์"
     },
-    "reversal": {
-      "confirmed": true,
-      "zone": "demand",
-      "low": 3666.9,
-      "high": 3703.4,
-      "side": "buy",
-      "note_th": "ราคากลับตัวที่ Demand Zone 3,666.9–3,703.4 นี่คือจุดกลับตัว เปลี่ยนจากลงเป็นขึ้น ให้สัญญาณ BUY",
-      "note_en": "Price reversed at Demand Zone 3,666.9–3,703.4 — this is the reversal point, turning down to up, BUY signal"
-    },
+    "reversal": null,
     "breakout": {
       "confirmed": false,
       "direction": "",
@@ -235,11 +129,11 @@
   },
   "suppress_entry": false,
   "alert": {
-    "stance": "BUY",
-    "stance_en": "BUY",
-    "kind": "reversal",
-    "reason_th": "ราคากลับตัวที่ Demand Zone 3,666.9–3,703.4 นี่คือจุดกลับตัว เปลี่ยนจากลงเป็นขึ้น ให้สัญญาณ BUY",
-    "reason_en": "Price reversed at Demand Zone 3,666.9–3,703.4 — this is the reversal point, turning down to up, BUY signal",
+    "stance": "รอ",
+    "stance_en": "waiting",
+    "kind": "wait",
+    "reason_th": "ยังรอแท่ง H1 ปิดยืนยันที่ Demand Zone 3,663.3–3,699.8",
+    "reason_en": "waiting for a confirming H1 close at Demand Zone 3,663.3–3,699.8",
     "lead_rule_th": "ราคาล่าสุด $X · ตอนนี้ BUY/SELL/รอ เพราะ…",
     "lead_rule_en": "Latest price $X · now BUY/SELL/waiting because …",
     "sideways_rule_th": "กราฟไซด์เวย์ ราคาระหว่าง A–B ไม่มีทิศชัด แนะนำรอดูแท่ง H1 ปิดออกจากช่วงก่อนเข้า",
