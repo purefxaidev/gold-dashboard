@@ -6,63 +6,63 @@
   "setup": "wait",
   "title_th": "ยังไม่มีจุดเข้าที่ชัด",
   "title_en": "No clear entry yet",
-  "thesis_th": "มุมมองรายวันกับสัญญาณชั่วโมงยังไม่สอดคล้อง รอราคาไปแตะระดับสำคัญก่อน",
-  "thesis_en": "Daily bias and the hourly signal do not agree. Wait for a key level.",
+  "thesis_th": "ระยะจุดตัดขาดทุนยังไม่คุ้มกับเป้าใกล้สุด รอจังหวะรีเทสต์ที่ชัดกว่า",
+  "thesis_en": "The nearest target does not yet pay for the stop. Wait for a cleaner retest.",
   "spot": 3657.84,
-  "entry": 3605.9,
-  "entry_low": 3603.9,
-  "entry_high": 3607.9,
+  "entry": 3655.0,
+  "entry_low": 3653.0,
+  "entry_high": 3657.0,
   "sl": null,
   "tps": [],
-  "invalidation": 3550.6,
-  "invalidation_th": "ยกเลิกแผนถ้าราคาผ่าน 3,550.6",
-  "invalidation_en": "Cancel if price trades through 3,550.6",
-  "trigger_th": "รอ — ยังไม่เข้าโซน · Demand 3,661.9–3,663.2 / Supply 3,662.9–3,664.0",
-  "trigger_en": "WAIT — no setup yet · Demand 3,661.9–3,663.2 / Supply 3,662.9–3,664.0",
+  "invalidation": 3648.0,
+  "invalidation_th": "ยกเลิกแผนถ้าราคาผ่าน 3,648.0",
+  "invalidation_en": "Cancel if price trades through 3,648.0",
+  "trigger_th": "รอ — ยังไม่เข้าโซน · Demand 3,655.4–3,656.6 / Supply 3,662.0–3,663.1",
+  "trigger_en": "WAIT — no setup yet · Demand 3,655.4–3,656.6 / Supply 3,662.0–3,663.1",
   "timeframe": "H1–D1",
   "timeframe_th": "รายชั่วโมงถึงรายวัน",
   "timeframe_en": "H1 to daily",
   "bias": "up",
   "bias_th": "เอียงขึ้นเหนือ R1",
   "bias_en": "Tilt up, above R1",
-  "atr": 1.7,
+  "atr": 2.1,
   "approach": null,
-  "updated": "2026-12-20T22:47:29.191263+07:00",
-  "updated_th": "20 ธ.ค. 2026 22:47:29 น. เวลาไทย",
-  "updated_en": "20 Dec 2026 22:47:29 Bangkok",
+  "updated": "2026-12-21T02:38:35.007338+07:00",
+  "updated_th": "21 ธ.ค. 2026 02:38:35 น. เวลาไทย",
+  "updated_en": "21 Dec 2026 02:38:35 Bangkok",
   "disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "disclaimer_en": "Education only — not investment advice. Always use a stop loss.",
   "spot_source": "swissquote",
   "trigger_zone": null,
   "demand_zone": {
-    "low": 3661.9,
-    "high": 3663.2,
+    "low": 3655.4,
+    "high": 3656.6,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งซื้อ",
     "source_en": "bullish order block",
-    "mitigated": true
+    "mitigated": false
   },
   "supply_zone": {
-    "low": 3662.9,
-    "high": 3664.0,
+    "low": 3662.0,
+    "high": 3663.1,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งขาย",
     "source_en": "bearish order block",
     "mitigated": false
   },
-  "why_th": "มุมมองรายวันกับสัญญาณชั่วโมงยังไม่สอดคล้อง รอราคาไปแตะระดับสำคัญก่อน",
-  "why_en": "Daily bias and the hourly signal do not agree. Wait for a key level.",
+  "why_th": "ระยะจุดตัดขาดทุนยังไม่คุ้มกับเป้าใกล้สุด รอจังหวะรีเทสต์ที่ชัดกว่า",
+  "why_en": "The nearest target does not yet pay for the stop. Wait for a cleaner retest.",
   "steps_th": [
-    "รอราคาเข้า Demand Zone 3,661.9–3,663.2",
+    "รอราคาเข้า Demand Zone 3,655.4–3,656.6",
     "เมื่อราคาอยู่ในโซนแล้ว จึงพิจารณาเข้า BUY — ไม่ไล่ถ้าราคาพุ่งพ้นโซน",
     "วาง SL ที่ —",
-    "ยังไม่มีเป้าที่คุ้มกับ SL — ถ้าหลุด 3,550.6 ให้เลิกแผน ไม่ต้องเข้า"
+    "ยังไม่มีเป้าที่คุ้มกับ SL — ถ้าหลุด 3,648.0 ให้เลิกแผน ไม่ต้องเข้า"
   ],
   "steps_en": [
-    "Wait for price to enter Demand Zone 3,661.9–3,663.2",
+    "Wait for price to enter Demand Zone 3,655.4–3,656.6",
     "Only then consider a BUY — do not chase if price has already left the zone",
     "Place the stop loss at —",
-    "There is no target that yet pays for the stop — cancel if price goes through 3,550.6, and do not enter"
+    "There is no target that yet pays for the stop — cancel if price goes through 3,648.0, and do not enter"
   ],
   "confidence": {
     "score": 42,
@@ -76,9 +76,9 @@
   "position": null,
   "reversal": [
     {
-      "price": 3550.6,
-      "label_th": "ยกเลิกแผนถ้าราคาผ่าน 3,550.6",
-      "label_en": "Cancel if price trades through 3,550.6"
+      "price": 3648.0,
+      "label_th": "ยกเลิกแผนถ้าราคาผ่าน 3,648.0",
+      "label_en": "Cancel if price trades through 3,648.0"
     }
   ],
   "guide_disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
@@ -86,14 +86,14 @@
   "h1": {
     "confirmed": false,
     "bar": {
-      "open_ts": 1797760800,
-      "open_iso": "2026-12-20T17:00:00+07:00",
-      "as_of_hm": "17:00",
-      "open": 3657.91,
-      "high": 3657.91,
-      "low": 3657.84,
+      "open_ts": 1797778800,
+      "open_iso": "2026-12-20T22:00:00+07:00",
+      "as_of_hm": "22:00",
+      "open": 3657.22,
+      "high": 3658.22,
+      "low": 3657.22,
       "close": 3657.84,
-      "bullish": false
+      "bullish": true
     },
     "note_th": "กราฟไซด์เวย์ ราคาระหว่าง 3,643.4–3,668.8 ไม่มีทิศชัด แนะนำรอดูแท่ง H1 ปิดออกจากช่วงก่อนเข้า",
     "note_en": "Sideways: price is between 3,643.4–3,668.8 with no clear direction. Wait for a closed H1 bar to leave this range before entering.",
