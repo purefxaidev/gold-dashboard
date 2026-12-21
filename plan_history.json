@@ -1,9 +1,48 @@
 {
   "started_at": "2026-11-13T20:59:46.850831+07:00",
-  "updated_at": "2026-12-21T05:50:28.126803+07:00",
+  "updated_at": "2026-12-21T08:37:45.375448+07:00",
   "source_note_th": "เริ่มนับผลจากรอบนี้ ไม่มีประวัติย้อนหลัง และไม่ได้สร้างผลลัพธ์สมมติ",
   "source_note_en": "Counted from this run onward. There is no backfilled history, and no results are invented.",
-  "open": null,
+  "open": {
+    "id": "9efeef7dfd8e",
+    "opened_at": "2026-12-21T08:37:45.375448+07:00",
+    "side": "buy",
+    "side_th": "ซื้อ",
+    "side_en": "BUY",
+    "entry": 3661.2,
+    "entry_low": 3659.2,
+    "entry_high": 3663.2,
+    "sl": 3654.2,
+    "tps": [
+      {
+        "n": 1,
+        "price": 3770.7,
+        "rr": 15.64
+      },
+      {
+        "n": 2,
+        "price": 3888.1,
+        "rr": 32.41
+      },
+      {
+        "n": 3,
+        "price": 3894.7,
+        "rr": 33.36
+      }
+    ],
+    "invalidation": 3654.2,
+    "title_th": "ซื้อโซน 3,659.2–3,663.2",
+    "title_en": "BUY zone 3,659.2–3,663.2",
+    "status": "open",
+    "outcome": null,
+    "r": null,
+    "reason_th": "",
+    "reason_en": "",
+    "closed_at": null,
+    "last_price": 3676.72,
+    "last_check": "2026-12-21T08:37:45.375448+07:00",
+    "reached": []
+  },
   "closed": [
     {
       "id": "d18b68861f3e",
