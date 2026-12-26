@@ -52,42 +52,42 @@
   "bias_en": "Tilt up, above R1",
   "atr": 1.4,
   "approach": "from_above",
-  "updated": "2026-12-26T07:57:10.994775+07:00",
-  "updated_th": "26 ธ.ค. 2026 07:57:10 น. เวลาไทย",
-  "updated_en": "26 Dec 2026 07:57:10 Bangkok",
+  "updated": "2026-12-26T14:01:55.606663+07:00",
+  "updated_th": "26 ธ.ค. 2026 14:01:55 น. เวลาไทย",
+  "updated_en": "26 Dec 2026 14:01:55 Bangkok",
   "disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "disclaimer_en": "Education only — not investment advice. Always use a stop loss.",
   "spot_source": "swissquote",
-  "trigger_zone": "entry",
+  "trigger_zone": "demand",
   "demand_zone": {
-    "low": 3632.1,
-    "high": 3634.3,
+    "low": 3613.0,
+    "high": 3621.8,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งซื้อ",
     "source_en": "bullish order block",
     "mitigated": false
   },
   "supply_zone": {
-    "low": 3754.7,
-    "high": 3788.0,
+    "low": 3756.4,
+    "high": 3789.7,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งขาย",
     "source_en": "bearish order block",
     "mitigated": false
   },
-  "trigger_th": "BUY ที่โซนเข้า 3,623.8–3,627.8",
-  "trigger_en": "BUY at entry zone 3,623.8–3,627.8",
+  "trigger_th": "BUY ที่ Demand Zone 3,613.0–3,621.8",
+  "trigger_en": "BUY at Demand Zone 3,613.0–3,621.8",
   "why_th": "เอียงขึ้นเหนือ R1 · รอราคาย่อลงโซน 3,625.8 (R2) จึงพิจารณาซื้อ",
   "why_en": "Tilt up, above R1 · Wait for a pullback into 3,625.8 (R2) before considering a buy",
   "steps_th": [
-    "รอราคาเข้า โซน 3,623.8–3,627.8",
+    "รอราคาเข้า Demand Zone 3,613.0–3,621.8",
     "เมื่อราคาอยู่ในโซนแล้ว จึงพิจารณาเข้า BUY — ไม่ไล่ถ้าราคาพุ่งพ้นโซน",
     "วาง SL ที่ 3,618.8",
     "ปิดบางส่วนที่ TP1 3,640.8 แล้วเลื่อน SL มาจุดเข้า 3,623.8–3,627.8",
     "ส่วนที่เหลือดู TP2 3,655.0 และ TP3 3,661.2 — ถ้าหลุดจุดยกเลิก 3,618.8 ให้เลิกแผน"
   ],
   "steps_en": [
-    "Wait for price to enter zone 3,623.8–3,627.8",
+    "Wait for price to enter Demand Zone 3,613.0–3,621.8",
     "Only then consider a BUY — do not chase if price has already left the zone",
     "Place the stop loss at 3,618.8",
     "Close a portion at TP1 3,640.8, then move the stop to the entry 3,623.8–3,627.8",
@@ -172,11 +172,11 @@
       "label_en": "Cancel if price trades below 3,618.8"
     },
     {
-      "price": 3788.0,
-      "low": 3754.7,
-      "high": 3788.0,
-      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,754.7–3,788.0",
-      "label_en": "Opposite sell area at Supply Zone 3,754.7–3,788.0"
+      "price": 3789.7,
+      "low": 3756.4,
+      "high": 3789.7,
+      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,756.4–3,789.7",
+      "label_en": "Opposite sell area at Supply Zone 3,756.4–3,789.7"
     }
   ],
   "guide_disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
@@ -184,14 +184,14 @@
   "h1": {
     "confirmed": false,
     "bar": {
-      "open_ts": 1798228800,
-      "open_iso": "2026-12-26T03:00:00+07:00",
-      "as_of_hm": "03:00",
-      "open": 3636.78,
-      "high": 3636.78,
-      "low": 3635.86,
+      "open_ts": 1798243200,
+      "open_iso": "2026-12-26T07:00:00+07:00",
+      "as_of_hm": "07:00",
+      "open": 3635.77,
+      "high": 3636.41,
+      "low": 3635.77,
       "close": 3636.39,
-      "bullish": false
+      "bullish": true
     },
     "note_th": "กราฟไซด์เวย์ ราคาระหว่าง 3,631.0–3,640.4 ไม่มีทิศชัด แนะนำรอดูแท่ง H1 ปิดออกจากช่วงก่อนเข้า",
     "note_en": "Sideways: price is between 3,631.0–3,640.4 with no clear direction. Wait for a closed H1 bar to leave this range before entering.",
