@@ -52,24 +52,24 @@
   "bias_en": "Tilt up, above R1",
   "atr": 1.1,
   "approach": "from_above",
-  "updated": "2026-12-27T05:30:04.534976+07:00",
-  "updated_th": "27 ธ.ค. 2026 05:30:04 น. เวลาไทย",
-  "updated_en": "27 Dec 2026 05:30:04 Bangkok",
+  "updated": "2026-12-27T08:51:21.789062+07:00",
+  "updated_th": "27 ธ.ค. 2026 08:51:21 น. เวลาไทย",
+  "updated_en": "27 Dec 2026 08:51:21 Bangkok",
   "disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
   "disclaimer_en": "Education only — not investment advice. Always use a stop loss.",
   "spot_source": "swissquote",
   "trigger_zone": "entry",
   "demand_zone": {
-    "low": 3633.2,
-    "high": 3634.8,
+    "low": 3634.1,
+    "high": 3635.7,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งซื้อ",
     "source_en": "bullish order block",
     "mitigated": false
   },
   "supply_zone": {
-    "low": 3754.7,
-    "high": 3788.0,
+    "low": 3755.6,
+    "high": 3788.9,
     "source": "order_block",
     "source_th": "ออเดอร์บล็อกฝั่งขาย",
     "source_en": "bearish order block",
@@ -172,11 +172,11 @@
       "label_en": "Cancel if price trades below 3,618.8"
     },
     {
-      "price": 3788.0,
-      "low": 3754.7,
-      "high": 3788.0,
-      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,754.7–3,788.0",
-      "label_en": "Opposite sell area at Supply Zone 3,754.7–3,788.0"
+      "price": 3788.9,
+      "low": 3755.6,
+      "high": 3788.9,
+      "label_th": "จุดกลับฝั่งขายที่ Supply Zone 3,755.6–3,788.9",
+      "label_en": "Opposite sell area at Supply Zone 3,755.6–3,788.9"
     }
   ],
   "guide_disclaimer_th": "เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน ใช้ SL เสมอ",
@@ -184,14 +184,14 @@
   "h1": {
     "confirmed": false,
     "bar": {
-      "open_ts": 1798308000,
-      "open_iso": "2026-12-27T01:00:00+07:00",
-      "as_of_hm": "01:00",
-      "open": 3635.69,
-      "high": 3636.74,
-      "low": 3635.69,
+      "open_ts": 1798322400,
+      "open_iso": "2026-12-27T05:00:00+07:00",
+      "as_of_hm": "05:00",
+      "open": 3637.63,
+      "high": 3637.64,
+      "low": 3636.38,
       "close": 3636.39,
-      "bullish": true
+      "bullish": false
     },
     "note_th": "กราฟไซด์เวย์ ราคาระหว่าง 3,631.0–3,640.4 ไม่มีทิศชัด แนะนำรอดูแท่ง H1 ปิดออกจากช่วงก่อนเข้า",
     "note_en": "Sideways: price is between 3,631.0–3,640.4 with no clear direction. Wait for a closed H1 bar to leave this range before entering.",
