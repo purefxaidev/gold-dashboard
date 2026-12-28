@@ -1,20 +1,20 @@
 {
  "source": "PureGold composite (RSI, moving averages, realized volatility, SPDR flows, momentum)",
- "as_of": "2026-12-27",
- "as_of_th": "27 ธ.ค. 2026",
- "as_of_en": "27 Dec 2026",
- "updated_at": "2026-12-27T23:15:13Z",
- "updated_at_bkk": "2026-12-28 06:15",
- "score": 54.2,
+ "as_of": "2026-12-28",
+ "as_of_th": "28 ธ.ค. 2026",
+ "as_of_en": "28 Dec 2026",
+ "updated_at": "2026-12-28T02:54:59Z",
+ "updated_at_bkk": "2026-12-28 09:54",
+ "score": 51.1,
  "label_th": "กลาง ๆ",
  "label_en": "Neutral",
  "zone": "neutral",
  "components": {
-  "rsi": 42.2,
-  "ma": 13.4,
-  "volatility": 78.9,
+  "rsi": 39.2,
+  "ma": 3.5,
+  "volatility": 84.5,
   "spdr": 100.0,
-  "momentum": 36.4
+  "momentum": 28.6
  },
  "component_labels_th": {
   "rsi": "RSI รายวัน 14 วัน",
@@ -33,10 +33,6 @@
  "formula_th": "ดัชนี 0–100 เท่ากับค่าเฉลี่ยอย่างง่ายขององค์ประกอบที่มีข้อมูลในวันนั้น (น้ำหนักเท่ากัน): 1) RSI รายวัน 14 วัน (ใช้ค่า RSI โดยตรง) 2) ระยะห่างจาก EMA20 และ EMA50 รายวัน โดย ±3% เทียบเท่า 0 หรือ 100 3) ความผันผวนที่เกิดขึ้นจริง 14 วัน เทียบกับ 60 วัน (ความผันผวนสูง = กลัวมากกว่า) 4) การเปลี่ยนแปลงถือครอง SPDR ย้อนหลัง 5 วันทำการ (±5 ตัน เทียบเท่า 0 หรือ 100) 5) โมเมนตัมราคา 5 วัน (±3%) และ 20 วัน (±6%). โซน: 0–24 กลัวสุดขีด, 25–44 กลัว, 45–55 กลาง ๆ, 56–74 โลภ, 75–100 โลภสุดขีด. เป็นดัชนีภายในของ PureGold จากข้อมูลสาธารณะ ไม่ใช่ดัชนี CNN Fear & Greed และไม่ใช่คำแนะนำการลงทุน.",
  "formula_en": "The 0–100 index is a simple average of whichever components are available that day (equal weights): 1) 14-day daily RSI (used as-is); 2) distance from the daily EMA20 and EMA50, with ±3% mapped to 0 or 100; 3) 14-day realized volatility versus the 60-day level (higher vol scores as more fear); 4) the 5-session change in SPDR holdings (±5 tonnes maps to 0 or 100); 5) 5-day (±3%) and 20-day (±6%) price momentum. Zones: 0–24 extreme fear, 25–44 fear, 45–55 neutral, 56–74 greed, 75–100 extreme greed. This is a PureGold composite from public inputs, not the CNN Fear & Greed Index, and not investment advice.",
  "history": [
-  {
-   "date": "2026-07-01",
-   "score": 23.5
-  },
   {
    "date": "2026-07-02",
    "score": 34.1
@@ -67,7 +63,7 @@
   },
   {
    "date": "2026-07-09",
-   "score": 44.1
+   "score": 44.0
   },
   {
    "date": "2026-07-10",
@@ -87,7 +83,7 @@
   },
   {
    "date": "2026-07-14",
-   "score": 43.2
+   "score": 43.1
   },
   {
    "date": "2026-07-15",
@@ -99,7 +95,7 @@
   },
   {
    "date": "2026-07-17",
-   "score": 30.3
+   "score": 30.2
   },
   {
    "date": "2026-07-18",
@@ -267,7 +263,7 @@
   },
   {
    "date": "2026-08-28",
-   "score": 39.4
+   "score": 39.5
   },
   {
    "date": "2026-08-29",
@@ -323,7 +319,7 @@
   },
   {
    "date": "2026-09-11",
-   "score": 31.0
+   "score": 30.9
   },
   {
    "date": "2026-09-12",
@@ -363,7 +359,7 @@
   },
   {
    "date": "2026-09-21",
-   "score": 67.7
+   "score": 67.8
   },
   {
    "date": "2026-09-22",
@@ -403,7 +399,7 @@
   },
   {
    "date": "2026-10-01",
-   "score": 40.1
+   "score": 40.0
   },
   {
    "date": "2026-10-02",
@@ -447,7 +443,7 @@
   },
   {
    "date": "2026-10-12",
-   "score": 45.5
+   "score": 45.4
   },
   {
    "date": "2026-10-13",
@@ -535,7 +531,7 @@
   },
   {
    "date": "2026-11-03",
-   "score": 20.1
+   "score": 20.0
   },
   {
    "date": "2026-11-04",
@@ -563,7 +559,7 @@
   },
   {
    "date": "2026-11-10",
-   "score": 45.9
+   "score": 45.8
   },
   {
    "date": "2026-11-11",
@@ -631,7 +627,7 @@
   },
   {
    "date": "2026-11-27",
-   "score": 18.0
+   "score": 17.9
   },
   {
    "date": "2026-11-28",
@@ -643,7 +639,7 @@
   },
   {
    "date": "2026-11-30",
-   "score": 23.0
+   "score": 22.9
   },
   {
    "date": "2026-12-01",
@@ -675,7 +671,7 @@
   },
   {
    "date": "2026-12-08",
-   "score": 51.2
+   "score": 51.1
   },
   {
    "date": "2026-12-09",
@@ -687,11 +683,11 @@
   },
   {
    "date": "2026-12-11",
-   "score": 41.9
+   "score": 41.8
   },
   {
    "date": "2026-12-12",
-   "score": 42.9
+   "score": 42.8
   },
   {
    "date": "2026-12-13",
@@ -719,7 +715,7 @@
   },
   {
    "date": "2026-12-19",
-   "score": 49.3
+   "score": 49.2
   },
   {
    "date": "2026-12-20",
@@ -739,11 +735,11 @@
   },
   {
    "date": "2026-12-24",
-   "score": 51.4
+   "score": 51.3
   },
   {
    "date": "2026-12-25",
-   "score": 52.2
+   "score": 52.1
   },
   {
    "date": "2026-12-26",
@@ -751,7 +747,11 @@
   },
   {
    "date": "2026-12-27",
-   "score": 54.2
+   "score": 52.8
+  },
+  {
+   "date": "2026-12-28",
+   "score": 51.1
   }
  ]
 }
