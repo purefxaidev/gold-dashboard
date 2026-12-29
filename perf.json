@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-29T10:43:58+07:00",
-  "as_of_bangkok": "2026-12-29 10:43",
-  "spot": 3610.145,
+  "as_of": "2026-12-29T18:44:05+07:00",
+  "as_of_bangkok": "2026-12-29 18:44",
+  "spot": 3594.03,
   "spot_source": "Swissquote XAU/USD mid",
   "history_source": "Yahoo Finance COMEX Gold (GC=F) daily close",
   "history_symbol": "GC=F",
@@ -17,12 +17,12 @@
       "target": "2026-12-22",
       "ref_date": "2026-12-22",
       "ref_close": 3607.3,
-      "change": 2.845,
-      "change_pct": 0.0789,
+      "change": -13.27,
+      "change_pct": -0.3679,
       "verify_source": "Binance PAXGUSDT daily close",
       "verify_ref_date": "2026-12-22",
       "verify_ref_close": 3592.73,
-      "verify_pct": 0.4847
+      "verify_pct": 0.0362
     },
     {
       "id": "1M",
@@ -32,12 +32,12 @@
       "target": "2026-11-29",
       "ref_date": "2026-11-27",
       "ref_close": 3639.6,
-      "change": -29.455,
-      "change_pct": -0.8093,
+      "change": -45.57,
+      "change_pct": -1.2521,
       "verify_source": "Binance PAXGUSDT daily close",
       "verify_ref_date": "2026-11-27",
       "verify_ref_close": 3654.18,
-      "verify_pct": -1.2051
+      "verify_pct": -1.6461
     },
     {
       "id": "3M",
@@ -47,12 +47,12 @@
       "target": "2026-09-30",
       "ref_date": "2026-09-30",
       "ref_close": 4186.7,
-      "change": -576.555,
-      "change_pct": -13.7711,
+      "change": -592.67,
+      "change_pct": -14.156,
       "verify_source": "Binance PAXGUSDT daily close",
       "verify_ref_date": "2026-09-30",
       "verify_ref_close": 4165.65,
-      "verify_pct": -13.3354
+      "verify_pct": -13.7222
     },
     {
       "id": "YTD",
@@ -62,12 +62,12 @@
       "target": "2026-01-01",
       "ref_date": "2025-12-31",
       "ref_close": 4341.1,
-      "change": -730.955,
-      "change_pct": -16.838,
+      "change": -747.07,
+      "change_pct": -17.2092,
       "verify_source": "Binance PAXGUSDT daily close",
       "verify_ref_date": "2025-12-31",
       "verify_ref_close": 4336.99,
-      "verify_pct": -16.7592
+      "verify_pct": -17.1308
     },
     {
       "id": "1Y",
@@ -77,12 +77,12 @@
       "target": "2025-12-29",
       "ref_date": "2025-12-29",
       "ref_close": 4343.6,
-      "change": -733.455,
-      "change_pct": -16.8859,
+      "change": -749.57,
+      "change_pct": -17.2569,
       "verify_source": "Binance PAXGUSDT daily close",
       "verify_ref_date": "2025-12-29",
       "verify_ref_close": 4364.34,
-      "verify_pct": -17.2808
+      "verify_pct": -17.6501
     }
   ]
 }
