@@ -1,21 +1,20 @@
 {
- "updated": "30 ธ.ค. 2026 22:23 น. (เวลาไทย)",
- "price": "3,551.64",
- "bias": "เอียงลง · ขึ้น 25% ลง 75% · ราคา ~3,551.64 · ขาขึ้น 1/5 · ขาลง 2/5 · ไซด์เวย์ 2/5 · ภาพรวมเอียงลง · H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ",
- "indicators": "M5 ขึ้น · M15 ไซด์เวย์ RSI 57.9 · H1 ไซด์เวย์ RSI 47.9 · H4 ลง · D1 ลง",
+ "updated": "31 ธ.ค. 2026 04:31 น. (เวลาไทย)",
+ "price": "3,523.22",
+ "bias": "เอียงลง · ขึ้น 16% ลง 84% · ราคา ~3,523.22 · ขาขึ้น 0/5 · ขาลง 5/5 · ไซด์เวย์ 0/5 · ภาพรวมเอียงลง · H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ",
+ "indicators": "M5 ลง · M15 ลง RSI 46.7 · H1 ลง RSI 40.0 · H4 ลง · D1 ลง",
  "resistance": [
-  "3,569.4 (ต้านใกล้)",
-  "3,610.7 (ต้านถัดไป)",
-  "3,617.9 (ต้านไกล)"
+  "3,554.7 (ต้านใกล้)",
+  "3,566.6 (ต้านถัดไป)",
+  "3,607.9 (ต้านไกล)"
  ],
  "support": [
-  "3,536.7 (แนวรับใกล้)",
-  "3,529.2 (แนวรับถัดไป)"
+  "3,513.4 (แนวรับใกล้)"
  ],
  "plans": [
   [
-   "แผนระยะสั้น 22:23 น.",
-   "Bias เอียงลง ขึ้น 25% ลง 75% · ราคา ~3,551.64",
+   "แผนระยะสั้น 04:31 น.",
+   "Bias เอียงลง ขึ้น 16% ลง 84% · ราคา ~3,523.22",
    "รอตามจุดรับ/ต้านด้านล่าง · ไม่ไล่ราคากลางกรอบ",
    "ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน"
   ]
@@ -34,14 +33,14 @@
    "https://www.forexfactory.com/calendar?range=oct19.2026-oct20.2026"
   ]
  ],
- "note": "ทองสปอต ~3,551.64 · AI ระยะสั้น เอียงลง (ขึ้น 25% ลง 75%) · ขาขึ้น 1/5 · ขาลง 2/5 · ไซด์เวย์ 2/5 · ภาพรวมเอียงลง · จุดเข้าเป็นเพียงกรอบวิเคราะห์ ไม่ใช่คำแนะนำการลงทุน · ความแม่นยำย้อนหลัง 7 วัน 53.8% / 30 วัน 50%",
- "ai_up_pct": 25,
- "ai_down_pct": 75,
+ "note": "ทองสปอต ~3,523.22 · AI ระยะสั้น เอียงลง (ขึ้น 16% ลง 84%) · ขาขึ้น 0/5 · ขาลง 5/5 · ไซด์เวย์ 0/5 · ภาพรวมเอียงลง · จุดเข้าเป็นเพียงกรอบวิเคราะห์ ไม่ใช่คำแนะนำการลงทุน · ความแม่นยำย้อนหลัง 7 วัน 61.5% / 30 วัน 51%",
+ "ai_up_pct": 16,
+ "ai_down_pct": 84,
  "ai_method": "SMC + MTF + RSI/EMA · ถ่วงน้ำหนักอัตโนมัติจากผลย้อนหลัง 4 ชม.",
  "ai_reasons": [
   [
    "down",
-   "ขาขึ้น 1/5 · ขาลง 2/5 · ไซด์เวย์ 2/5 · ภาพรวมเอียงลง"
+   "ขาขึ้น 0/5 · ขาลง 5/5 · ไซด์เวย์ 0/5 · ภาพรวมเอียงลง"
   ],
   [
    "down",
@@ -49,32 +48,32 @@
   ],
   [
    "down",
-   "H4 ตามแนวโน้ม เอียงลง"
+   "ราคาเทียบ EMA20/50 ชั่วโมง เอียงลง"
   ],
   [
    "down",
-   "H1 BOS ขาลง"
+   "H4 ตามแนวโน้ม เอียงลง"
   ]
  ],
  "ev_plans": [
   {
-   "name": "SELL รีเทสต์ 3,569.4",
-   "name_en": "SELL retest 3,569.4",
+   "name": "SELL รีเทสต์ 3,554.7",
+   "name_en": "SELL retest 3,554.7",
    "side": "sell",
-   "entry": 3569.4,
-   "sl": 3582.0,
-   "tp": 3536.7,
+   "entry": 3554.7,
+   "sl": 3567.3,
+   "tp": 3513.4,
    "p_win": 0.62,
    "status": "รอราคากลับมาแตะต้านแล้วกลับตัว ไม่ไล่ขายกลางทาง",
    "status_en": "Wait for a retest of resistance and a turn; do not chase a mid-move sell"
   },
   {
-   "name": "BUY รีเทสต์ 3,536.7",
-   "name_en": "BUY retest 3,536.7",
+   "name": "BUY รีเทสต์ 3,513.4",
+   "name_en": "BUY retest 3,513.4",
    "side": "buy",
-   "entry": 3536.7,
-   "sl": 3524.1,
-   "tp": 3569.4,
+   "entry": 3513.4,
+   "sl": 3500.8,
+   "tp": 3554.7,
    "p_win": 0.32,
    "status": "รอราคากลับมาแตะรับแล้วเด้ง ไม่ไล่ซื้อกลางทาง",
    "status_en": "Wait for a retest of support and a bounce; do not chase a mid-move buy"
@@ -87,33 +86,32 @@
   "interval": "อัปเดตอัตโนมัติ · วิเคราะห์อย่างเดียว (ไม่เผยแพร่พอร์ตสาธารณะ)",
   "interval_en": "Automatic refresh · analysis only (no public portfolio)"
  },
- "updated_en": "Dec 30, 2026 22:23 (Thai time)",
- "price_en": "3,551.64",
- "bias_en": "Lean down · up 25% down 75% · price ~3,551.64 · Up 1/5 · Down 2/5 · Sideways 2/5 · overall leaning down · H1: bearish BOS, downtrend continuing",
- "indicators_en": "M5 up · M15 sideways RSI 57.9 · H1 sideways RSI 47.9 · H4 down · D1 down",
+ "updated_en": "Dec 31, 2026 04:31 (Thai time)",
+ "price_en": "3,523.22",
+ "bias_en": "Lean down · up 16% down 84% · price ~3,523.22 · Up 0/5 · Down 5/5 · Sideways 0/5 · overall leaning down · H1: bearish BOS, downtrend continuing",
+ "indicators_en": "M5 down · M15 down RSI 46.7 · H1 down RSI 40.0 · H4 down · D1 down",
  "resistance_en": [
-  "3,569.4 (nearest resistance)",
-  "3,610.7 (next resistance)",
-  "3,617.9 (further resistance)"
+  "3,554.7 (nearest resistance)",
+  "3,566.6 (next resistance)",
+  "3,607.9 (further resistance)"
  ],
  "support_en": [
-  "3,536.7 (nearest support)",
-  "3,529.2 (next support)"
+  "3,513.4 (nearest support)"
  ],
  "plans_en": [
   [
-   "Short-term plan 22:23",
-   "Bias lean down up 25% down 75% · price ~3,551.64",
+   "Short-term plan 04:31",
+   "Bias lean down up 16% down 84% · price ~3,523.22",
    "Wait for the support/resistance levels below · do not chase mid-range",
    "For education only, not investment advice"
   ]
  ],
- "note_en": "Spot gold ~3,551.64 · short-term AI lean down (up 25% down 75%) · Up 1/5 · Down 2/5 · Sideways 2/5 · overall leaning down · levels are analysis only, not investment advice · rolling accuracy 7d 53.8% / 30d 50%",
+ "note_en": "Spot gold ~3,523.22 · short-term AI lean down (up 16% down 84%) · Up 0/5 · Down 5/5 · Sideways 0/5 · overall leaning down · levels are analysis only, not investment advice · rolling accuracy 7d 61.5% / 30d 51%",
  "ai_method_en": "SMC + MTF + RSI/EMA · weights auto-adjusted from 4-hour outcomes",
  "ai_reasons_en": [
   [
    "down",
-   "Up 1/5 · Down 2/5 · Sideways 2/5 · overall leaning down"
+   "Up 0/5 · Down 5/5 · Sideways 0/5 · overall leaning down"
   ],
   [
    "down",
@@ -121,11 +119,11 @@
   ],
   [
    "down",
-   "H4 follows the trend leaning down"
+   "Price vs H1 EMA20/50 leaning down"
   ],
   [
    "down",
-   "H1 BOS bearish"
+   "H4 follows the trend leaning down"
   ]
  ],
  "ev_method_en": "EV = p×RR − (1−p) · p calibrated to recent accuracy · entries from nearby S/R",
@@ -146,102 +144,96 @@
  "mtf": [
   {
    "tf": "M5",
-   "trend": "up",
-   "label": "ขาขึ้น",
-   "rsi": 63.0,
-   "ema20": 3546.09,
-   "ema50": 3542.65
+   "trend": "down",
+   "label": "ขาลง",
+   "rsi": 49.1,
+   "ema20": 3523.45,
+   "ema50": 3524.34
   },
   {
    "tf": "M15",
-   "trend": "sideways",
-   "label": "ไซด์เวย์",
-   "rsi": 57.9,
-   "ema20": 3542.72,
-   "ema50": 3545.96
+   "trend": "down",
+   "label": "ขาลง",
+   "rsi": 46.7,
+   "ema20": 3524.95,
+   "ema50": 3530.77
   },
   {
    "tf": "H1",
-   "trend": "sideways",
-   "label": "ไซด์เวย์",
-   "rsi": 47.9,
-   "ema20": 3551.04,
-   "ema50": 3567.47
+   "trend": "down",
+   "label": "ขาลง",
+   "rsi": 40.0,
+   "ema20": 3535.24,
+   "ema50": 3554.87
   },
   {
    "tf": "H4",
    "trend": "down",
    "label": "ขาลง",
-   "rsi": 38.7,
-   "ema20": 3577.13,
-   "ema50": 3602.94
+   "rsi": 31.1,
+   "ema20": 3563.8,
+   "ema50": 3593.62
   },
   {
    "tf": "D1",
    "trend": "down",
    "label": "ขาลง",
-   "rsi": 36.2,
-   "ema20": 3633.01,
-   "ema50": 3724.37
+   "rsi": 33.0,
+   "ema20": 3627.73,
+   "ema50": 3720.51
   }
  ],
  "mtf_en": [
   {
    "tf": "M5",
-   "trend": "up",
-   "label": "Uptrend",
-   "rsi": 63.0,
-   "ema20": 3546.09,
-   "ema50": 3542.65
+   "trend": "down",
+   "label": "Downtrend",
+   "rsi": 49.1,
+   "ema20": 3523.45,
+   "ema50": 3524.34
   },
   {
    "tf": "M15",
-   "trend": "sideways",
-   "label": "Sideways",
-   "rsi": 57.9,
-   "ema20": 3542.72,
-   "ema50": 3545.96
+   "trend": "down",
+   "label": "Downtrend",
+   "rsi": 46.7,
+   "ema20": 3524.95,
+   "ema50": 3530.77
   },
   {
    "tf": "H1",
-   "trend": "sideways",
-   "label": "Sideways",
-   "rsi": 47.9,
-   "ema20": 3551.04,
-   "ema50": 3567.47
+   "trend": "down",
+   "label": "Downtrend",
+   "rsi": 40.0,
+   "ema20": 3535.24,
+   "ema50": 3554.87
   },
   {
    "tf": "H4",
    "trend": "down",
    "label": "Downtrend",
-   "rsi": 38.7,
-   "ema20": 3577.13,
-   "ema50": 3602.94
+   "rsi": 31.1,
+   "ema20": 3563.8,
+   "ema50": 3593.62
   },
   {
    "tf": "D1",
    "trend": "down",
    "label": "Downtrend",
-   "rsi": 36.2,
-   "ema20": 3633.01,
-   "ema50": 3724.37
+   "rsi": 33.0,
+   "ema20": 3627.73,
+   "ema50": 3720.51
   }
  ],
- "mtf_align": "ขาขึ้น 1/5 · ขาลง 2/5 · ไซด์เวย์ 2/5 · ภาพรวมเอียงลง",
- "mtf_align_en": "Up 1/5 · Down 2/5 · Sideways 2/5 · overall leaning down",
+ "mtf_align": "ขาขึ้น 0/5 · ขาลง 5/5 · ไซด์เวย์ 0/5 · ภาพรวมเอียงลง",
+ "mtf_align_en": "Up 0/5 · Down 5/5 · Sideways 0/5 · overall leaning down",
  "markets": [
   {
    "symbol": "EURUSD",
-   "price": 1.0612,
+   "price": 1.0601,
    "dp": 5,
-   "chg_pct": -0.6,
+   "chg_pct": -0.7,
    "spark": [
-    1.067008,
-    1.067122,
-    1.06735,
-    1.067008,
-    1.067122,
-    1.067578,
     1.067464,
     1.067806,
     1.068034,
@@ -282,49 +274,49 @@
     1.060895,
     1.061121,
     1.061797,
-    1.061233,
-    1.061233
+    1.062135,
+    1.059996,
+    1.060783,
+    1.060558,
+    1.059883,
+    1.059996,
+    1.06022,
+    1.060108
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "sideways",
-     "rsi": 47.5
+     "trend": "down",
+     "rsi": 42.6
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 36.8
+     "rsi": 36.5
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 29.5
+     "rsi": 30.1
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 29.4
+     "rsi": 28.8
     }
    ],
    "bias": "down",
-   "support": 1.0609,
-   "resistance": 1.06326,
+   "support": 1.06,
+   "resistance": 1.06247,
    "bias_label": "เอียงลง",
-   "setup": "รอขายโซน 1.06287–1.06326 (แนวต้านใกล้สุด)"
+   "setup": "รอขายโซน 1.06205–1.06247 (แนวต้านใกล้สุด)"
   },
   {
    "symbol": "GBPUSD",
-   "price": 1.2714,
+   "price": 1.2702,
    "dp": 5,
-   "chg_pct": -0.5,
+   "chg_pct": -0.59,
    "spark": [
-    1.276047,
-    1.276536,
-    1.277465,
-    1.277172,
-    1.277335,
-    1.276748,
     1.277678,
     1.278053,
     1.278805,
@@ -365,49 +357,49 @@
     1.27131,
     1.271553,
     1.271731,
-    1.271375,
-    1.27144
+    1.273399,
+    1.270519,
+    1.270971,
+    1.270632,
+    1.269857,
+    1.269857,
+    1.270196,
+    1.270228
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "sideways",
-     "rsi": 48.6
+     "trend": "down",
+     "rsi": 44.3
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 38.3
+     "rsi": 38.7
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 34.5
+     "rsi": 35.7
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 27.8
+     "rsi": 27.2
     }
    ],
    "bias": "down",
    "support": 1.26986,
    "resistance": 1.27343,
    "bias_label": "เอียงลง",
-   "setup": "รอขายโซน 1.27291–1.27343 (แนวต้านใกล้สุด)"
+   "setup": "รอขายโซน 1.27281–1.27343 (แนวต้านใกล้สุด)"
   },
   {
    "symbol": "USDJPY",
-   "price": 162.349,
+   "price": 162.382,
    "dp": 3,
-   "chg_pct": -0.14,
+   "chg_pct": -0.12,
    "spark": [
-    162.661,
-    162.647,
-    162.618,
-    162.712,
-    162.69,
-    162.654,
     162.586,
     162.648,
     162.648,
@@ -448,49 +440,49 @@
     162.504,
     162.468,
     162.28,
-    162.351,
-    162.353
+    162.268,
+    162.432,
+    162.386,
+    162.334,
+    162.396,
+    162.391,
+    162.388,
+    162.382
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "down",
-     "rsi": 39.8
+     "trend": "sideways",
+     "rsi": 51.5
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 39.0
+     "rsi": 43.4
     },
     {
      "tf": "H4",
      "trend": "sideways",
-     "rsi": 50.2
+     "rsi": 51.3
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 67.0
+     "rsi": 67.5
     }
    ],
    "bias": "neutral",
-   "support": 162.037,
+   "support": 162.217,
    "resistance": 162.579,
    "bias_label": "กลางๆ",
-   "setup": "รอ ยังไม่มีทิศชัด กรอบ 162.037–162.579"
+   "setup": "รอ ยังไม่มีทิศชัด กรอบ 162.217–162.579"
   },
   {
    "symbol": "AUDUSD",
-   "price": 0.648,
+   "price": 0.6473,
    "dp": 5,
-   "chg_pct": -0.53,
+   "chg_pct": -0.64,
    "spark": [
-    0.650364,
-    0.650872,
-    0.651254,
-    0.651254,
-    0.651339,
-    0.650999,
     0.651508,
     0.65189,
     0.651806,
@@ -531,49 +523,49 @@
     0.64792,
     0.647794,
     0.648214,
-    0.64813,
-    0.648046
+    0.648845,
+    0.647082,
+    0.647585,
+    0.647459,
+    0.647124,
+    0.647207,
+    0.647333,
+    0.647333
    ],
    "tfs": [
     {
      "tf": "M15",
      "trend": "down",
-     "rsi": 46.5
+     "rsi": 44.7
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 32.0
+     "rsi": 35.9
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 34.5
+     "rsi": 34.6
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 36.6
+     "rsi": 35.9
     }
    ],
    "bias": "down",
-   "support": 0.64796,
-   "resistance": 0.65087,
+   "support": 0.64708,
+   "resistance": 0.64893,
    "bias_label": "เอียงลง",
-   "setup": "รอขายโซน 0.65060–0.65087 (แนวต้านใกล้สุด)"
+   "setup": "รอขายโซน 0.64864–0.64893 (แนวต้านใกล้สุด)"
   },
   {
    "symbol": "USDCHF",
-   "price": 0.8673,
+   "price": 0.8689,
    "dp": 5,
-   "chg_pct": 0.3,
+   "chg_pct": 0.48,
    "spark": [
-    0.86507,
-    0.86506,
-    0.86433,
-    0.86525,
-    0.86501,
-    0.86411,
     0.86471,
     0.86431,
     0.86458,
@@ -614,49 +606,49 @@
     0.86839,
     0.86776,
     0.86732,
-    0.86733,
-    0.86726
+    0.86637,
+    0.86865,
+    0.8683,
+    0.86847,
+    0.86895,
+    0.86893,
+    0.86888,
+    0.86891
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "down",
-     "rsi": 42.7
+     "trend": "up",
+     "rsi": 57.7
     },
     {
      "tf": "H1",
-     "trend": "sideways",
-     "rsi": 49.9
+     "trend": "up",
+     "rsi": 59.0
     },
     {
      "tf": "H4",
      "trend": "up",
-     "rsi": 55.7
+     "rsi": 60.3
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 64.4
+     "rsi": 65.7
     }
    ],
-   "bias": "neutral",
+   "bias": "up",
    "support": 0.86657,
-   "resistance": 0.86737,
-   "bias_label": "กลางๆ",
-   "setup": "รอ ยังไม่มีทิศชัด กรอบ 0.86657–0.86737"
+   "resistance": 0.86914,
+   "bias_label": "เอียงขึ้น",
+   "setup": "รอซื้อโซน 0.86657–0.86710 (แนวรับใกล้สุด)"
   },
   {
    "symbol": "USDCAD",
-   "price": 1.4408,
+   "price": 1.4428,
    "dp": 5,
-   "chg_pct": 0.41,
+   "chg_pct": 0.55,
    "spark": [
-    1.43708,
-    1.4362,
-    1.4355,
-    1.43573,
-    1.43527,
-    1.4349,
     1.4344,
     1.43444,
     1.4346,
@@ -697,49 +689,49 @@
     1.4433,
     1.4427,
     1.44174,
-    1.4408,
-    1.44082
+    1.43966,
+    1.44367,
+    1.44246,
+    1.44325,
+    1.44313,
+    1.44276,
+    1.44276,
+    1.44284
    ],
    "tfs": [
     {
      "tf": "M15",
      "trend": "sideways",
-     "rsi": 33.9
+     "rsi": 51.3
     },
     {
      "tf": "H1",
-     "trend": "sideways",
-     "rsi": 48.3
+     "trend": "up",
+     "rsi": 56.2
     },
     {
      "tf": "H4",
      "trend": "up",
-     "rsi": 60.0
+     "rsi": 63.1
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 59.2
+     "rsi": 60.9
     }
    ],
    "bias": "up",
    "support": 1.4395,
-   "resistance": 1.4444,
+   "resistance": 1.44398,
    "bias_label": "เอียงขึ้น",
-   "setup": "รอซื้อโซน 1.43950–1.44022 (แนวรับใกล้สุด)"
+   "setup": "รอซื้อโซน 1.43950–1.44037 (แนวรับใกล้สุด)"
   },
   {
    "symbol": "BTCUSD",
-   "price": 48885.0,
+   "price": 48754.0,
    "dp": 0,
-   "chg_pct": 1.77,
+   "chg_pct": 1.5,
    "spark": [
-    48551.0,
-    48415.0,
-    48540.0,
-    48622.0,
-    48589.0,
-    48651.0,
     48965.0,
     48884.0,
     48907.0,
@@ -780,51 +772,51 @@
     48631.0,
     48755.0,
     49065.0,
-    48870.0,
-    48885.0
+    48834.0,
+    48634.0,
+    48355.0,
+    48264.0,
+    48360.0,
+    48246.0,
+    48822.0,
+    48754.0
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "up",
-     "rsi": 57.5
+     "trend": "sideways",
+     "rsi": 59.8
     },
     {
      "tf": "H1",
-     "trend": "up",
-     "rsi": 59.1
+     "trend": "sideways",
+     "rsi": 55.3
     },
     {
      "tf": "H4",
-     "trend": "sideways",
-     "rsi": 53.8
+     "trend": "up",
+     "rsi": 52.2
     },
     {
      "tf": "D1",
      "trend": "sideways",
-     "rsi": 47.1
+     "rsi": 46.7
     }
    ],
-   "bias": "up",
+   "bias": "neutral",
    "support": 48712.0,
    "resistance": 48893.0,
-   "bias_label": "เอียงขึ้น",
-   "setup": "รอซื้อโซน 48,712–48,891 (แนวรับใกล้สุด)"
+   "bias_label": "กลางๆ",
+   "setup": "รอ ยังไม่มีทิศชัด กรอบ 48,712–48,893"
   }
  ],
  "markets_en": [
   {
    "symbol": "EURUSD",
-   "price": 1.0612,
+   "price": 1.0601,
    "dp": 5,
-   "chg_pct": -0.6,
+   "chg_pct": -0.7,
    "spark": [
-    1.067008,
-    1.067122,
-    1.06735,
-    1.067008,
-    1.067122,
-    1.067578,
     1.067464,
     1.067806,
     1.068034,
@@ -865,49 +857,49 @@
     1.060895,
     1.061121,
     1.061797,
-    1.061233,
-    1.061233
+    1.062135,
+    1.059996,
+    1.060783,
+    1.060558,
+    1.059883,
+    1.059996,
+    1.06022,
+    1.060108
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "sideways",
-     "rsi": 47.5
+     "trend": "down",
+     "rsi": 42.6
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 36.8
+     "rsi": 36.5
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 29.5
+     "rsi": 30.1
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 29.4
+     "rsi": 28.8
     }
    ],
    "bias": "down",
-   "support": 1.0609,
-   "resistance": 1.06326,
+   "support": 1.06,
+   "resistance": 1.06247,
    "bias_label": "Bearish",
-   "setup": "Sell zone 1.06287–1.06326 (nearest resistance)"
+   "setup": "Sell zone 1.06205–1.06247 (nearest resistance)"
   },
   {
    "symbol": "GBPUSD",
-   "price": 1.2714,
+   "price": 1.2702,
    "dp": 5,
-   "chg_pct": -0.5,
+   "chg_pct": -0.59,
    "spark": [
-    1.276047,
-    1.276536,
-    1.277465,
-    1.277172,
-    1.277335,
-    1.276748,
     1.277678,
     1.278053,
     1.278805,
@@ -948,49 +940,49 @@
     1.27131,
     1.271553,
     1.271731,
-    1.271375,
-    1.27144
+    1.273399,
+    1.270519,
+    1.270971,
+    1.270632,
+    1.269857,
+    1.269857,
+    1.270196,
+    1.270228
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "sideways",
-     "rsi": 48.6
+     "trend": "down",
+     "rsi": 44.3
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 38.3
+     "rsi": 38.7
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 34.5
+     "rsi": 35.7
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 27.8
+     "rsi": 27.2
     }
    ],
    "bias": "down",
    "support": 1.26986,
    "resistance": 1.27343,
    "bias_label": "Bearish",
-   "setup": "Sell zone 1.27291–1.27343 (nearest resistance)"
+   "setup": "Sell zone 1.27281–1.27343 (nearest resistance)"
   },
   {
    "symbol": "USDJPY",
-   "price": 162.349,
+   "price": 162.382,
    "dp": 3,
-   "chg_pct": -0.14,
+   "chg_pct": -0.12,
    "spark": [
-    162.661,
-    162.647,
-    162.618,
-    162.712,
-    162.69,
-    162.654,
     162.586,
     162.648,
     162.648,
@@ -1031,49 +1023,49 @@
     162.504,
     162.468,
     162.28,
-    162.351,
-    162.353
+    162.268,
+    162.432,
+    162.386,
+    162.334,
+    162.396,
+    162.391,
+    162.388,
+    162.382
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "down",
-     "rsi": 39.8
+     "trend": "sideways",
+     "rsi": 51.5
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 39.0
+     "rsi": 43.4
     },
     {
      "tf": "H4",
      "trend": "sideways",
-     "rsi": 50.2
+     "rsi": 51.3
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 67.0
+     "rsi": 67.5
     }
    ],
    "bias": "neutral",
-   "support": 162.037,
+   "support": 162.217,
    "resistance": 162.579,
    "bias_label": "Neutral",
-   "setup": "Wait, no clear direction; range 162.037–162.579"
+   "setup": "Wait, no clear direction; range 162.217–162.579"
   },
   {
    "symbol": "AUDUSD",
-   "price": 0.648,
+   "price": 0.6473,
    "dp": 5,
-   "chg_pct": -0.53,
+   "chg_pct": -0.64,
    "spark": [
-    0.650364,
-    0.650872,
-    0.651254,
-    0.651254,
-    0.651339,
-    0.650999,
     0.651508,
     0.65189,
     0.651806,
@@ -1114,49 +1106,49 @@
     0.64792,
     0.647794,
     0.648214,
-    0.64813,
-    0.648046
+    0.648845,
+    0.647082,
+    0.647585,
+    0.647459,
+    0.647124,
+    0.647207,
+    0.647333,
+    0.647333
    ],
    "tfs": [
     {
      "tf": "M15",
      "trend": "down",
-     "rsi": 46.5
+     "rsi": 44.7
     },
     {
      "tf": "H1",
      "trend": "down",
-     "rsi": 32.0
+     "rsi": 35.9
     },
     {
      "tf": "H4",
      "trend": "down",
-     "rsi": 34.5
+     "rsi": 34.6
     },
     {
      "tf": "D1",
      "trend": "down",
-     "rsi": 36.6
+     "rsi": 35.9
     }
    ],
    "bias": "down",
-   "support": 0.64796,
-   "resistance": 0.65087,
+   "support": 0.64708,
+   "resistance": 0.64893,
    "bias_label": "Bearish",
-   "setup": "Sell zone 0.65060–0.65087 (nearest resistance)"
+   "setup": "Sell zone 0.64864–0.64893 (nearest resistance)"
   },
   {
    "symbol": "USDCHF",
-   "price": 0.8673,
+   "price": 0.8689,
    "dp": 5,
-   "chg_pct": 0.3,
+   "chg_pct": 0.48,
    "spark": [
-    0.86507,
-    0.86506,
-    0.86433,
-    0.86525,
-    0.86501,
-    0.86411,
     0.86471,
     0.86431,
     0.86458,
@@ -1197,49 +1189,49 @@
     0.86839,
     0.86776,
     0.86732,
-    0.86733,
-    0.86726
+    0.86637,
+    0.86865,
+    0.8683,
+    0.86847,
+    0.86895,
+    0.86893,
+    0.86888,
+    0.86891
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "down",
-     "rsi": 42.7
+     "trend": "up",
+     "rsi": 57.7
     },
     {
      "tf": "H1",
-     "trend": "sideways",
-     "rsi": 49.9
+     "trend": "up",
+     "rsi": 59.0
     },
     {
      "tf": "H4",
      "trend": "up",
-     "rsi": 55.7
+     "rsi": 60.3
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 64.4
+     "rsi": 65.7
     }
    ],
-   "bias": "neutral",
+   "bias": "up",
    "support": 0.86657,
-   "resistance": 0.86737,
-   "bias_label": "Neutral",
-   "setup": "Wait, no clear direction; range 0.86657–0.86737"
+   "resistance": 0.86914,
+   "bias_label": "Bullish",
+   "setup": "Buy zone 0.86657–0.86710 (nearest support)"
   },
   {
    "symbol": "USDCAD",
-   "price": 1.4408,
+   "price": 1.4428,
    "dp": 5,
-   "chg_pct": 0.41,
+   "chg_pct": 0.55,
    "spark": [
-    1.43708,
-    1.4362,
-    1.4355,
-    1.43573,
-    1.43527,
-    1.4349,
     1.4344,
     1.43444,
     1.4346,
@@ -1280,49 +1272,49 @@
     1.4433,
     1.4427,
     1.44174,
-    1.4408,
-    1.44082
+    1.43966,
+    1.44367,
+    1.44246,
+    1.44325,
+    1.44313,
+    1.44276,
+    1.44276,
+    1.44284
    ],
    "tfs": [
     {
      "tf": "M15",
      "trend": "sideways",
-     "rsi": 33.9
+     "rsi": 51.3
     },
     {
      "tf": "H1",
-     "trend": "sideways",
-     "rsi": 48.3
+     "trend": "up",
+     "rsi": 56.2
     },
     {
      "tf": "H4",
      "trend": "up",
-     "rsi": 60.0
+     "rsi": 63.1
     },
     {
      "tf": "D1",
      "trend": "up",
-     "rsi": 59.2
+     "rsi": 60.9
     }
    ],
    "bias": "up",
    "support": 1.4395,
-   "resistance": 1.4444,
+   "resistance": 1.44398,
    "bias_label": "Bullish",
-   "setup": "Buy zone 1.43950–1.44022 (nearest support)"
+   "setup": "Buy zone 1.43950–1.44037 (nearest support)"
   },
   {
    "symbol": "BTCUSD",
-   "price": 48885.0,
+   "price": 48754.0,
    "dp": 0,
-   "chg_pct": 1.77,
+   "chg_pct": 1.5,
    "spark": [
-    48551.0,
-    48415.0,
-    48540.0,
-    48622.0,
-    48589.0,
-    48651.0,
     48965.0,
     48884.0,
     48907.0,
@@ -1363,54 +1355,60 @@
     48631.0,
     48755.0,
     49065.0,
-    48870.0,
-    48885.0
+    48834.0,
+    48634.0,
+    48355.0,
+    48264.0,
+    48360.0,
+    48246.0,
+    48822.0,
+    48754.0
    ],
    "tfs": [
     {
      "tf": "M15",
-     "trend": "up",
-     "rsi": 57.5
+     "trend": "sideways",
+     "rsi": 59.8
     },
     {
      "tf": "H1",
-     "trend": "up",
-     "rsi": 59.1
+     "trend": "sideways",
+     "rsi": 55.3
     },
     {
      "tf": "H4",
-     "trend": "sideways",
-     "rsi": 53.8
+     "trend": "up",
+     "rsi": 52.2
     },
     {
      "tf": "D1",
      "trend": "sideways",
-     "rsi": 47.1
+     "rsi": 46.7
     }
    ],
-   "bias": "up",
+   "bias": "neutral",
    "support": 48712.0,
    "resistance": 48893.0,
-   "bias_label": "Bullish",
-   "setup": "Buy zone 48,712–48,891 (nearest support)"
+   "bias_label": "Neutral",
+   "setup": "Wait, no clear direction; range 48,712–48,893"
   }
  ],
- "mtf_updated": "2026-12-30 22:23",
+ "mtf_updated": "2026-12-31 04:31",
  "smc": {
   "XAUUSD": {
    "M15": {
     "order_blocks": [
      {
       "type": "bearish",
-      "top": 3584.84,
-      "bottom": 3581.05,
+      "top": 3553.87,
+      "bottom": 3542.71,
       "mitigated": false,
-      "t": 1798553700
+      "t": 1798641900
      },
      {
       "type": "bearish",
-      "top": 3561.25,
-      "bottom": 3556.59,
+      "top": 3558.4,
+      "bottom": 3553.74,
       "mitigated": true,
       "t": 1798616700
      }
@@ -1418,253 +1416,246 @@
     "fvg": [
      {
       "type": "bearish",
-      "top": 3558.63,
-      "bottom": 3557.69,
+      "top": 3546.32,
+      "bottom": 3543.91,
       "filled": false,
-      "t": 1798618500
+      "t": 1798643700
+     },
+     {
+      "type": "bearish",
+      "top": 3543.92,
+      "bottom": 3540.06,
+      "filled": false,
+      "t": 1798644600
      },
      {
       "type": "bullish",
-      "top": 3531.01,
-      "bottom": 3529.64,
+      "top": 3518.54,
+      "bottom": 3516.76,
       "filled": false,
-      "t": 1798637400
-     },
-     {
-      "type": "bullish",
-      "top": 3538.48,
-      "bottom": 3530.54,
-      "filled": false,
-      "t": 1798638300
+      "t": 1798653600
      }
     ],
     "bos": {
      "dir": "bear",
-     "level": 3546.85,
-     "t": 1798569000
+     "level": 3519.03,
+     "t": 1798649100
     },
     "choch": {
      "dir": "bear",
-     "level": 3556.59,
+     "level": 3553.74,
      "t": 1798619400
     },
     "liquidity": [
      {
       "type": "equal_lows",
-      "level": 3538.51
+      "level": 3535.65
      },
      {
       "type": "equal_lows",
-      "level": 3537.94
+      "level": 3513.49
      },
      {
       "type": "swing_high",
-      "level": 3566.0
+      "level": 3529.76
      },
      {
       "type": "swing_low",
-      "level": 3521.88
+      "level": 3517.86
      }
     ],
     "zone": {
-     "name": "premium",
-     "pos_pct": 63,
-     "eq": 3545.64,
-     "hi": 3569.4,
-     "lo": 3521.88
+     "name": "discount",
+     "pos_pct": 19,
+     "eq": 3538.74,
+     "hi": 3564.1,
+     "lo": 3513.38
     },
-    "last_event": "choch_bear",
-    "price": 3551.64
+    "last_event": "bos_bear",
+    "price": 3523.22
    },
    "H1": {
     "order_blocks": [
      {
       "type": "bearish",
-      "top": 3617.94,
-      "bottom": 3605.4,
+      "top": 3615.09,
+      "bottom": 3602.55,
       "mitigated": false,
       "t": 1798531200
      },
      {
       "type": "bearish",
-      "top": 3617.94,
-      "bottom": 3605.4,
+      "top": 3615.09,
+      "bottom": 3602.55,
       "mitigated": false,
       "t": 1798531200
      },
      {
       "type": "bearish",
-      "top": 3569.4,
-      "bottom": 3562.25,
+      "top": 3566.55,
+      "bottom": 3559.4,
       "mitigated": false,
       "t": 1798610400
      },
      {
-      "type": "bullish",
-      "top": 3615.73,
-      "bottom": 3604.68,
+      "type": "bearish",
+      "top": 3553.87,
+      "bottom": 3535.63,
       "mitigated": true,
-      "t": 1798527600
+      "t": 1798639200
      }
     ],
     "fvg": [
      {
       "type": "bearish",
-      "top": 3579.25,
-      "bottom": 3573.85,
+      "top": 3597.25,
+      "bottom": 3588.0,
+      "filled": false,
+      "t": 1798538400
+     },
+     {
+      "type": "bearish",
+      "top": 3576.4,
+      "bottom": 3571.0,
       "filled": false,
       "t": 1798552800
      },
      {
       "type": "bearish",
-      "top": 3571.13,
-      "bottom": 3562.44,
+      "top": 3568.28,
+      "bottom": 3559.59,
       "filled": false,
       "t": 1798556400
-     },
-     {
-      "type": "bullish",
-      "top": 3547.7,
-      "bottom": 3540.73,
-      "filled": false,
-      "t": 1798639200
      }
     ],
     "bos": {
      "dir": "bear",
-     "level": 3529.23,
-     "t": 1798632000
+     "level": 3519.03,
+     "t": 1798646400
     },
     "choch": {
      "dir": "bear",
-     "level": 3597.05,
+     "level": 3594.2,
      "t": 1798538400
     },
     "liquidity": [
      {
       "type": "equal_highs",
-      "level": 3609.88
+      "level": 3627.98
+     },
+     {
+      "type": "equal_highs",
+      "level": 3607.03
      },
      {
       "type": "equal_lows",
-      "level": 3628.91
-     },
-     {
-      "type": "equal_lows",
-      "level": 3580.28
+      "level": 3577.43
      },
      {
       "type": "swing_high",
-      "level": 3569.4
+      "level": 3536.26
      },
      {
       "type": "swing_low",
-      "level": 3521.88
+      "level": 3513.38
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 31,
-     "eq": 3569.91,
-     "hi": 3617.94,
-     "lo": 3521.88
+     "pos_pct": 10,
+     "eq": 3564.24,
+     "hi": 3615.09,
+     "lo": 3513.38
     },
     "last_event": "bos_bear",
-    "price": 3551.64
+    "price": 3523.22
    },
    "H4": {
     "order_blocks": [
      {
       "type": "bearish",
-      "top": 3615.73,
-      "bottom": 3597.05,
+      "top": 3612.88,
+      "bottom": 3594.2,
       "mitigated": false,
       "t": 1798516800
      },
      {
       "type": "bearish",
-      "top": 3646.93,
-      "bottom": 3631.37,
+      "top": 3554.65,
+      "bottom": 3519.03,
       "mitigated": true,
-      "t": 1798387200
+      "t": 1798632000
      }
     ],
     "fvg": [
      {
       "type": "bearish",
-      "top": 3685.09,
-      "bottom": 3678.46,
+      "top": 3682.24,
+      "bottom": 3675.61,
       "filled": false,
       "t": 1797552000
      },
      {
       "type": "bearish",
-      "top": 3597.05,
-      "bottom": 3593.6,
+      "top": 3594.2,
+      "bottom": 3590.75,
       "filled": false,
       "t": 1798531200
      },
      {
       "type": "bearish",
-      "top": 3579.96,
-      "bottom": 3562.44,
+      "top": 3577.11,
+      "bottom": 3559.59,
       "filled": false,
       "t": 1798545600
      }
     ],
     "bos": {
      "dir": "bear",
-     "level": 3578.6,
-     "t": 1798545600
+     "level": 3526.38,
+     "t": 1798646400
     },
     "choch": {
      "dir": "bear",
-     "level": 3625.51,
+     "level": 3622.66,
      "t": 1798401600
     },
     "liquidity": [
      {
       "type": "equal_highs",
-      "level": 3610.74
+      "level": 3607.89
      },
      {
       "type": "equal_lows",
-      "level": 3625.19
+      "level": 3622.34
      },
      {
       "type": "equal_lows",
-      "level": 3567.74
+      "level": 3564.89
      },
      {
       "type": "swing_high",
-      "level": 3569.4
+      "level": 3566.55
      },
      {
       "type": "swing_low",
-      "level": 3529.23
+      "level": 3526.38
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 19,
-     "eq": 3601.09,
-     "hi": 3680.3,
-     "lo": 3521.88
+     "pos_pct": 6,
+     "eq": 3595.41,
+     "hi": 3677.45,
+     "lo": 3513.38
     },
     "last_event": "bos_bear",
-    "price": 3551.64
+    "price": 3523.22
    }
   },
   "EURUSD": {
    "M15": {
     "order_blocks": [
-     {
-      "type": "bearish",
-      "top": 1.06781,
-      "bottom": 1.06735,
-      "mitigated": false,
-      "t": 1798557300
-     },
      {
       "type": "bearish",
       "top": 1.06315,
@@ -1673,41 +1664,48 @@
       "t": 1798616700
      },
      {
-      "type": "bullish",
-      "top": 1.06101,
-      "bottom": 1.06,
+      "type": "bearish",
+      "top": 1.06236,
+      "bottom": 1.06168,
       "mitigated": false,
-      "t": 1798635600
+      "t": 1798645500
      },
      {
       "type": "bearish",
-      "top": 1.06112,
-      "bottom": 1.06089,
+      "top": 1.06089,
+      "bottom": 1.06056,
+      "mitigated": false,
+      "t": 1798657200
+     },
+     {
+      "type": "bullish",
+      "top": 1.06078,
+      "bottom": 1.06045,
       "mitigated": true,
-      "t": 1798633800
+      "t": 1798653600
      }
     ],
     "fvg": [
      {
-      "type": "bullish",
-      "top": 1.06112,
-      "bottom": 1.06056,
+      "type": "bearish",
+      "top": 1.06281,
+      "bottom": 1.06214,
       "filled": false,
-      "t": 1798637400
+      "t": 1798617600
      },
      {
       "type": "bearish",
       "top": 1.06168,
-      "bottom": 1.06146,
+      "bottom": 1.06112,
       "filled": false,
-      "t": 1798642800
+      "t": 1798646400
      },
      {
       "type": "bearish",
-      "top": 1.06135,
-      "bottom": 1.06123,
+      "top": 1.06078,
+      "bottom": 1.06033,
       "filled": false,
-      "t": 1798643700
+      "t": 1798659000
      }
     ],
     "bos": {
@@ -1716,15 +1714,11 @@
      "t": 1798635600
     },
     "choch": {
-     "dir": "bull",
-     "level": 1.06112,
-     "t": 1798637400
+     "dir": "bear",
+     "level": 1.06022,
+     "t": 1798659900
     },
     "liquidity": [
-     {
-      "type": "equal_highs",
-      "level": 1.06112
-     },
      {
       "type": "equal_lows",
       "level": 1.06101
@@ -1734,23 +1728,27 @@
       "level": 1.06089
      },
      {
+      "type": "equal_lows",
+      "level": 1.05988
+     },
+     {
       "type": "swing_high",
-      "level": 1.06247
+      "level": 1.06135
      },
      {
       "type": "swing_low",
-      "level": 1.06112
+      "level": 1.05988
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 34,
-     "eq": 1.0618,
-     "hi": 1.0636,
-     "lo": 1.06
+     "pos_pct": 7,
+     "eq": 1.06152,
+     "hi": 1.06315,
+     "lo": 1.05988
     },
-    "last_event": "choch_bull",
-    "price": 1.06123
+    "last_event": "choch_bear",
+    "price": 1.06011
    },
    "H1": {
     "order_blocks": [
@@ -1805,10 +1803,6 @@
     "liquidity": [
      {
       "type": "equal_lows",
-      "level": 1.06678
-     },
-     {
-      "type": "equal_lows",
       "level": 1.06644
      },
      {
@@ -1816,23 +1810,27 @@
       "level": 1.06236
      },
      {
+      "type": "equal_lows",
+      "level": 1.05988
+     },
+     {
       "type": "swing_high",
-      "level": 1.06247
+      "level": 1.06135
      },
      {
       "type": "swing_low",
-      "level": 1.06
+      "level": 1.05988
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 12,
-     "eq": 1.06522,
-     "hi": 1.07044,
-     "lo": 1.06
+     "pos_pct": 2,
+     "eq": 1.06459,
+     "hi": 1.06929,
+     "lo": 1.05988
     },
     "last_event": "bos_bear",
-    "price": 1.06123
+    "price": 1.06011
    },
    "H4": {
     "order_blocks": [
@@ -1915,13 +1913,13 @@
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 8,
-     "eq": 1.06746,
-     "hi": 1.07492,
-     "lo": 1.06
+     "pos_pct": 2,
+     "eq": 1.06734,
+     "hi": 1.07481,
+     "lo": 1.05988
     },
     "last_event": "bos_bear",
-    "price": 1.06123
+    "price": 1.06011
    }
   },
   "GBPUSD": {
@@ -1929,97 +1927,79 @@
     "order_blocks": [
      {
       "type": "bearish",
-      "top": 1.27944,
-      "bottom": 1.27879,
+      "top": 1.2738,
+      "bottom": 1.27286,
       "mitigated": false,
-      "t": 1798557300
-     },
-     {
-      "type": "bullish",
-      "top": 1.27133,
-      "bottom": 1.26986,
-      "mitigated": false,
-      "t": 1798635600
+      "t": 1798645500
      },
      {
       "type": "bearish",
-      "top": 1.27282,
-      "bottom": 1.27158,
-      "mitigated": false,
-      "t": 1798641000
-     },
-     {
-      "type": "bullish",
-      "top": 1.27222,
-      "bottom": 1.27155,
+      "top": 1.27102,
+      "bottom": 1.27055,
       "mitigated": true,
-      "t": 1798638300
+      "t": 1798657200
      }
     ],
     "fvg": [
      {
       "type": "bearish",
-      "top": 1.27283,
-      "bottom": 1.27254,
+      "top": 1.27163,
+      "bottom": 1.27129,
       "filled": false,
-      "t": 1798613100
-     },
-     {
-      "type": "bullish",
-      "top": 1.27155,
-      "bottom": 1.27081,
-      "filled": false,
-      "t": 1798637400
+      "t": 1798647300
      },
      {
       "type": "bearish",
-      "top": 1.27155,
-      "bottom": 1.27144,
+      "top": 1.27031,
+      "bottom": 1.27012,
       "filled": false,
-      "t": 1798643700
+      "t": 1798662600
+     },
+     {
+      "type": "bullish",
+      "top": 1.27023,
+      "bottom": 1.27018,
+      "filled": false,
+      "t": 1798665300
      }
     ],
     "bos": {
-     "dir": "bull",
-     "level": 1.27222,
-     "t": 1798641000
+     "dir": "bear",
+     "level": 1.27037,
+     "t": 1798659900
     },
     "choch": {
      "dir": "bear",
-     "level": 1.27142,
-     "t": 1798643700
+     "level": 1.27137,
+     "t": 1798647300
     },
     "liquidity": [
      {
-      "type": "equal_highs",
-      "level": 1.27323
-     },
-     {
-      "type": "equal_highs",
-      "level": 1.27164
+      "type": "equal_lows",
+      "level": 1.27032
      },
      {
       "type": "equal_lows",
-      "level": 1.27265
+      "level": 1.26986
      },
      {
       "type": "swing_high",
-      "level": 1.27282
+      "level": 1.27058
      },
      {
       "type": "swing_low",
-      "level": 1.27142
+      "level": 1.26978
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 42,
-     "eq": 1.27175,
-     "hi": 1.27364,
-     "lo": 1.26986
+     "pos_pct": 11,
+     "eq": 1.27179,
+     "hi": 1.2738,
+     "lo": 1.26978
     },
-    "last_event": "choch_bear",
-    "price": 1.27144
+    "last_event": "bos_bear",
+    "price": 1.27023
    },
    "H1": {
     "order_blocks": [
@@ -2032,17 +2012,10 @@
      },
      {
       "type": "bearish",
-      "top": 1.27341,
-      "bottom": 1.27285,
-      "mitigated": false,
-      "t": 1798606800
-     },
-     {
-      "type": "bullish",
-      "top": 1.27807,
-      "bottom": 1.27707,
+      "top": 1.27107,
+      "bottom": 1.27037,
       "mitigated": true,
-      "t": 1798527600
+      "t": 1798650000
      }
     ],
     "fvg": [
@@ -2059,19 +2032,12 @@
       "bottom": 1.27431,
       "filled": false,
       "t": 1798560000
-     },
-     {
-      "type": "bearish",
-      "top": 1.27285,
-      "bottom": 1.27254,
-      "filled": false,
-      "t": 1798610400
      }
     ],
     "bos": {
      "dir": "bear",
-     "level": 1.27223,
-     "t": 1798614000
+     "level": 1.27031,
+     "t": 1798657200
     },
     "choch": {
      "dir": "bear",
@@ -2080,35 +2046,35 @@
     },
     "liquidity": [
      {
-      "type": "equal_highs",
-      "level": 1.28
-     },
-     {
-      "type": "equal_lows",
-      "level": 1.27672
-     },
-     {
       "type": "equal_lows",
       "level": 1.27707
      },
      {
+      "type": "equal_lows",
+      "level": 1.27032
+     },
+     {
+      "type": "equal_lows",
+      "level": 1.26982
+     },
+     {
       "type": "swing_high",
-      "level": 1.27282
+      "level": 1.27146
      },
      {
       "type": "swing_low",
-      "level": 1.26986
+      "level": 1.26978
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 15,
-     "eq": 1.27522,
+     "pos_pct": 4,
+     "eq": 1.27518,
      "hi": 1.28059,
-     "lo": 1.26986
+     "lo": 1.26978
     },
     "last_event": "bos_bear",
-    "price": 1.27144
+    "price": 1.27023
    },
    "H4": {
     "order_blocks": [
@@ -2181,7 +2147,7 @@
      },
      {
       "type": "swing_high",
-      "level": 1.28059
+      "level": 1.2738
      },
      {
       "type": "swing_low",
@@ -2190,13 +2156,13 @@
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 13,
-     "eq": 1.27606,
+     "pos_pct": 4,
+     "eq": 1.27602,
      "hi": 1.28226,
-     "lo": 1.26986
+     "lo": 1.26978
     },
     "last_event": "choch_bear",
-    "price": 1.27144
+    "price": 1.27023
    }
   },
   "USDJPY": {
@@ -2210,18 +2176,11 @@
       "t": 1798601400
      },
      {
-      "type": "bearish",
-      "top": 162.468,
-      "bottom": 162.419,
-      "mitigated": false,
-      "t": 1798638300
-     },
-     {
       "type": "bullish",
-      "top": 162.472,
-      "bottom": 162.443,
+      "top": 162.345,
+      "bottom": 162.257,
       "mitigated": true,
-      "t": 1798630200
+      "t": 1798645500
      }
     ],
     "fvg": [
@@ -2240,11 +2199,11 @@
       "t": 1798637400
      },
      {
-      "type": "bearish",
-      "top": 162.404,
-      "bottom": 162.336,
+      "type": "bullish",
+      "top": 162.304,
+      "bottom": 162.27,
       "filled": false,
-      "t": 1798641000
+      "t": 1798659000
      }
     ],
     "bos": {
@@ -2253,18 +2212,14 @@
      "t": 1798626600
     },
     "choch": {
-     "dir": "bear",
-     "level": 162.394,
-     "t": 1798641000
+     "dir": "bull",
+     "level": 162.397,
+     "t": 1798648200
     },
     "liquidity": [
      {
       "type": "equal_highs",
-      "level": 162.765
-     },
-     {
-      "type": "equal_lows",
-      "level": 162.692
+      "level": 162.413
      },
      {
       "type": "equal_lows",
@@ -2272,22 +2227,22 @@
      },
      {
       "type": "swing_high",
-      "level": 162.579
+      "level": 162.411
      },
      {
       "type": "swing_low",
-      "level": 162.224
+      "level": 162.3
      }
     ],
     "zone": {
-     "name": "discount",
-     "pos_pct": 41,
-     "eq": 162.416,
-     "hi": 162.795,
-     "lo": 162.037
+     "name": "equilibrium",
+     "pos_pct": 50,
+     "eq": 162.382,
+     "hi": 162.579,
+     "lo": 162.185
     },
-    "last_event": "choch_bear",
-    "price": 162.349
+    "last_event": "choch_bull",
+    "price": 162.382
    },
    "H1": {
     "order_blocks": [
@@ -2309,15 +2264,8 @@
       "type": "bearish",
       "top": 162.54,
       "bottom": 162.451,
-      "mitigated": false,
-      "t": 1798632000
-     },
-     {
-      "type": "bullish",
-      "top": 162.281,
-      "bottom": 162.19,
       "mitigated": true,
-      "t": 1798430400
+      "t": 1798632000
      }
     ],
     "fvg": [
@@ -2329,18 +2277,18 @@
       "t": 1798416000
      },
      {
+      "type": "bullish",
+      "top": 162.006,
+      "bottom": 161.993,
+      "filled": false,
+      "t": 1798419600
+     },
+     {
       "type": "bearish",
       "top": 162.74,
       "bottom": 162.556,
       "filled": false,
       "t": 1798603200
-     },
-     {
-      "type": "bearish",
-      "top": 162.419,
-      "bottom": 162.397,
-      "filled": false,
-      "t": 1798639200
      }
     ],
     "bos": {
@@ -2368,22 +2316,22 @@
      },
      {
       "type": "swing_high",
-      "level": 162.579
+      "level": 162.461
      },
      {
       "type": "swing_low",
-      "level": 162.224
+      "level": 162.185
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 36,
-     "eq": 162.475,
-     "hi": 162.912,
+     "pos_pct": 42,
+     "eq": 162.447,
+     "hi": 162.857,
      "lo": 162.037
     },
     "last_event": "bos_bear",
-    "price": 162.353
+    "price": 162.382
    },
    "H4": {
     "order_blocks": [
@@ -2462,25 +2410,18 @@
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 74,
+     "pos_pct": 75,
      "eq": 161.843,
      "hi": 162.912,
      "lo": 160.774
     },
     "last_event": "choch_bear",
-    "price": 162.353
+    "price": 162.382
    }
   },
   "AUDUSD": {
    "M15": {
     "order_blocks": [
-     {
-      "type": "bearish",
-      "top": 0.65176,
-      "bottom": 0.65147,
-      "mitigated": false,
-      "t": 1798557300
-     },
      {
       "type": "bearish",
       "top": 0.65028,
@@ -2497,76 +2438,83 @@
      },
      {
       "type": "bearish",
-      "top": 0.64847,
-      "bottom": 0.64817,
+      "top": 0.64885,
+      "bottom": 0.6483,
+      "mitigated": false,
+      "t": 1798645500
+     },
+     {
+      "type": "bearish",
+      "top": 0.6475,
+      "bottom": 0.64738,
       "mitigated": true,
-      "t": 1798632000
+      "t": 1798655400
      }
     ],
     "fvg": [
      {
       "type": "bearish",
-      "top": 0.64994,
-      "bottom": 0.64969,
+      "top": 0.648,
+      "bottom": 0.64788,
       "filled": false,
-      "t": 1798599600
+      "t": 1798647300
      },
      {
       "type": "bearish",
-      "top": 0.64918,
-      "bottom": 0.64897,
+      "top": 0.64779,
+      "bottom": 0.6475,
       "filled": false,
-      "t": 1798614000
+      "t": 1798648200
      },
      {
       "type": "bearish",
-      "top": 0.64817,
-      "bottom": 0.64805,
+      "top": 0.6475,
+      "bottom": 0.64738,
       "filled": false,
-      "t": 1798643700
+      "t": 1798658100
      }
     ],
     "bos": {
      "dir": "bear",
-     "level": 0.64792,
-     "t": 1798635600
+     "level": 0.64725,
+     "t": 1798659900
     },
     "choch": {
      "dir": "bear",
-     "level": 0.64965,
-     "t": 1798587000
+     "level": 0.64771,
+     "t": 1798648200
     },
     "liquidity": [
      {
       "type": "equal_highs",
-      "level": 0.64885
+      "level": 0.64771
      },
      {
       "type": "equal_highs",
-      "level": 0.64855
+      "level": 0.64746
      },
      {
-      "type": "equal_highs",
-      "level": 0.64847
+      "type": "equal_lows",
+      "level": 0.64708
      },
      {
       "type": "swing_high",
-      "level": 0.64838
+      "level": 0.64746
      },
      {
       "type": "swing_low",
-      "level": 0.64771
+      "level": 0.64721
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 18,
-     "eq": 0.64912,
-     "hi": 0.65079,
-     "lo": 0.64746
+     "pos_pct": 10,
+     "eq": 0.64836,
+     "hi": 0.64965,
+     "lo": 0.64708
     },
     "last_event": "bos_bear",
-    "price": 0.64805
+    "price": 0.64733
    },
    "H1": {
     "order_blocks": [
@@ -2586,20 +2534,20 @@
      },
      {
       "type": "bearish",
-      "top": 0.64847,
-      "bottom": 0.648,
+      "top": 0.64885,
+      "bottom": 0.64805,
+      "mitigated": false,
+      "t": 1798642800
+     },
+     {
+      "type": "bullish",
+      "top": 0.64826,
+      "bottom": 0.64746,
       "mitigated": true,
-      "t": 1798624800
+      "t": 1798635600
      }
     ],
     "fvg": [
-     {
-      "type": "bearish",
-      "top": 0.64994,
-      "bottom": 0.64973,
-      "filled": false,
-      "t": 1798599600
-     },
      {
       "type": "bearish",
       "top": 0.64948,
@@ -2613,6 +2561,13 @@
       "bottom": 0.64885,
       "filled": false,
       "t": 1798614000
+     },
+     {
+      "type": "bearish",
+      "top": 0.64805,
+      "bottom": 0.64758,
+      "filled": false,
+      "t": 1798646400
      }
     ],
     "bos": {
@@ -2622,14 +2577,10 @@
     },
     "choch": {
      "dir": "bear",
-     "level": 0.65092,
-     "t": 1798560000
+     "level": 0.64746,
+     "t": 1798646400
     },
     "liquidity": [
-     {
-      "type": "equal_lows",
-      "level": 0.64798
-     },
      {
       "type": "equal_lows",
       "level": 0.65019
@@ -2639,23 +2590,27 @@
       "level": 0.65089
      },
      {
+      "type": "equal_lows",
+      "level": 0.64708
+     },
+     {
       "type": "swing_high",
-      "level": 0.64855
+      "level": 0.64771
      },
      {
       "type": "swing_low",
-      "level": 0.64746
+      "level": 0.64708
      }
     ],
     "zone": {
      "name": "discount",
-     "pos_pct": 10,
-     "eq": 0.65031,
+     "pos_pct": 4,
+     "eq": 0.65013,
      "hi": 0.65317,
-     "lo": 0.64746
+     "lo": 0.64708
     },
-    "last_event": "bos_bear",
-    "price": 0.64805
+    "last_event": "choch_bear",
+    "price": 0.64733
    },
    "H4": {
     "order_blocks": [
@@ -2682,10 +2637,10 @@
      },
      {
       "type": "bearish",
-      "top": 0.65257,
-      "bottom": 0.65253,
+      "top": 0.64885,
+      "bottom": 0.64746,
       "mitigated": true,
-      "t": 1798185600
+      "t": 1798632000
      }
     ],
     "fvg": [
@@ -2712,9 +2667,9 @@
      }
     ],
     "bos": {
-     "dir": "bull",
-     "level": 0.65096,
-     "t": 1798070400
+     "dir": "bear",
+     "level": 0.648,
+     "t": 1798646400
     },
     "choch": {
      "dir": "bear",
@@ -2744,75 +2699,68 @@
      }
     ],
     "zone": {
-     "name": "premium",
-     "pos_pct": 64,
-     "eq": 0.6458,
+     "name": "equilibrium",
+     "pos_pct": 55,
+     "eq": 0.64656,
      "hi": 0.65385,
-     "lo": 0.63775
+     "lo": 0.63926
     },
-    "last_event": "choch_bear",
-    "price": 0.64805
+    "last_event": "bos_bear",
+    "price": 0.64733
    }
   },
   "USDCHF": {
    "M15": {
     "order_blocks": [
      {
-      "type": "bearish",
-      "top": 0.86914,
-      "bottom": 0.86838,
+      "type": "bullish",
+      "top": 0.86723,
+      "bottom": 0.8663,
       "mitigated": false,
-      "t": 1798635600
+      "t": 1798645500
      },
      {
       "type": "bullish",
-      "top": 0.86833,
-      "bottom": 0.86792,
+      "top": 0.86897,
+      "bottom": 0.86847,
       "mitigated": true,
-      "t": 1798633800
+      "t": 1798660800
      }
     ],
     "fvg": [
      {
       "type": "bullish",
-      "top": 0.8652,
-      "bottom": 0.8648,
+      "top": 0.86752,
+      "bottom": 0.86723,
       "filled": false,
-      "t": 1798544700
+      "t": 1798646400
      },
      {
-      "type": "bearish",
-      "top": 0.86858,
-      "bottom": 0.86806,
+      "type": "bullish",
+      "top": 0.86848,
+      "bottom": 0.86821,
       "filled": false,
-      "t": 1798637400
-     },
-     {
-      "type": "bearish",
-      "top": 0.86799,
-      "bottom": 0.8679,
-      "filled": false,
-      "t": 1798638300
+      "t": 1798659000
      }
     ],
     "bos": {
-     "dir": "bull",
-     "level": 0.86884,
-     "t": 1798635600
+     "dir": "bear",
+     "level": 0.86639,
+     "t": 1798645500
     },
     "choch": {
-     "dir": "bear",
-     "level": 0.86792,
-     "t": 1798638300
+     "dir": "bull",
+     "level": 0.869,
+     "t": 1798664400
     },
     "liquidity": [
      {
-      "type": "equal_lows",
-      "level": 0.86702
+      "type": "equal_highs",
+      "level": 0.869
      },
      {
-      "type": "equal_lows",
-      "level": 0.86681
+      "type": "equal_highs",
+      "level": 0.86905
      },
      {
       "type": "equal_lows",
@@ -2820,22 +2768,22 @@
      },
      {
       "type": "swing_high",
-      "level": 0.86763
+      "level": 0.86905
      },
      {
       "type": "swing_low",
-      "level": 0.86639
+      "level": 0.86749
      }
     ],
     "zone": {
-     "name": "discount",
-     "pos_pct": 32,
-     "eq": 0.86777,
+     "name": "premium",
+     "pos_pct": 92,
+     "eq": 0.86772,
      "hi": 0.86914,
-     "lo": 0.86639
+     "lo": 0.86629
     },
-    "last_event": "choch_bear",
-    "price": 0.86726
+    "last_event": "choch_bull",
+    "price": 0.86891
    },
    "H1": {
     "order_blocks": [
@@ -2847,11 +2795,11 @@
       "t": 1798416000
      },
      {
-      "type": "bullish",
-      "top": 0.86711,
-      "bottom": 0.86595,
+      "type": "bearish",
+      "top": 0.86863,
+      "bottom": 0.86725,
       "mitigated": true,
-      "t": 1798549200
+      "t": 1798628400
      }
     ],
     "fvg": [],
@@ -2861,9 +2809,9 @@
      "t": 1798182000
     },
     "choch": {
-     "dir": "bull",
-     "level": 0.86711,
-     "t": 1798560000
+     "dir": "bear",
+     "level": 0.86657,
+     "t": 1798642800
     },
     "liquidity": [
      {
@@ -2884,18 +2832,18 @@
      },
      {
       "type": "swing_low",
-      "level": 0.86639
+      "level": 0.86749
      }
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 66,
-     "eq": 0.86635,
+     "pos_pct": 96,
+     "eq": 0.86636,
      "hi": 0.86914,
-     "lo": 0.86355
+     "lo": 0.86358
     },
-    "last_event": "choch_bull",
-    "price": 0.86726
+    "last_event": "choch_bear",
+    "price": 0.86891
    },
    "H4": {
     "order_blocks": [
@@ -2922,10 +2870,10 @@
      },
      {
       "type": "bullish",
-      "top": 0.86648,
-      "bottom": 0.86358,
+      "top": 0.86914,
+      "bottom": 0.8663,
       "mitigated": true,
-      "t": 1798531200
+      "t": 1798632000
      }
     ],
     "fvg": [
@@ -2952,9 +2900,9 @@
      }
     ],
     "bos": {
-     "dir": "bear",
-     "level": 0.8613,
-     "t": 1798171200
+     "dir": "bull",
+     "level": 0.86884,
+     "t": 1798646400
     },
     "choch": {
      "dir": "bull",
@@ -2976,7 +2924,7 @@
      },
      {
       "type": "swing_high",
-      "level": 0.86884
+      "level": 0.86914
      },
      {
       "type": "swing_low",
@@ -2984,14 +2932,14 @@
      }
     ],
     "zone": {
-     "name": "equilibrium",
-     "pos_pct": 47,
+     "name": "premium",
+     "pos_pct": 59,
      "eq": 0.86767,
      "hi": 0.87424,
      "lo": 0.8611
     },
-    "last_event": "choch_bull",
-    "price": 0.86726
+    "last_event": "bos_bull",
+    "price": 0.86891
    }
   },
   "USDCAD": {
@@ -3001,26 +2949,11 @@
       "type": "bearish",
       "top": 1.4444,
       "bottom": 1.4431,
-      "mitigated": false,
-      "t": 1798635600
-     },
-     {
-      "type": "bullish",
-      "top": 1.44378,
-      "bottom": 1.4427,
       "mitigated": true,
-      "t": 1798627500
+      "t": 1798635600
      }
     ],
-    "fvg": [
-     {
-      "type": "bearish",
-      "top": 1.4434,
-      "bottom": 1.44307,
-      "filled": false,
-      "t": 1798637400
-     }
-    ],
+    "fvg": [],
     "bos": {
      "dir": "bull",
      "level": 1.44378,
@@ -3033,35 +2966,35 @@
     },
     "liquidity": [
      {
-      "type": "equal_highs",
-      "level": 1.44379
-     },
-     {
-      "type": "equal_lows",
-      "level": 1.4402
-     },
-     {
       "type": "equal_lows",
       "level": 1.4412
      },
      {
+      "type": "equal_lows",
+      "level": 1.4421
+     },
+     {
+      "type": "equal_lows",
+      "level": 1.4423
+     },
+     {
       "type": "swing_high",
-      "level": 1.4444
+      "level": 1.44332
      },
      {
       "type": "swing_low",
-      "level": 1.4403
+      "level": 1.4423
      }
     ],
     "zone": {
-     "name": "discount",
-     "pos_pct": 13,
-     "eq": 1.44235,
+     "name": "premium",
+     "pos_pct": 71,
+     "eq": 1.44175,
      "hi": 1.4444,
-     "lo": 1.4403
+     "lo": 1.4391
     },
     "last_event": "choch_bear",
-    "price": 1.44082
+    "price": 1.44284
    },
    "H1": {
     "order_blocks": [
@@ -3073,7 +3006,15 @@
       "t": 1798614000
      }
     ],
-    "fvg": [],
+    "fvg": [
+     {
+      "type": "bullish",
+      "top": 1.4421,
+      "bottom": 1.44185,
+      "filled": false,
+      "t": 1798646400
+     }
+    ],
     "bos": {
      "dir": "bull",
      "level": 1.44222,
@@ -3086,35 +3027,35 @@
     },
     "liquidity": [
      {
-      "type": "equal_lows",
-      "level": 1.43385
-     },
-     {
-      "type": "equal_lows",
-      "level": 1.4331
+      "type": "equal_highs",
+      "level": 1.43744
      },
      {
       "type": "equal_lows",
       "level": 1.4334
      },
      {
+      "type": "equal_lows",
+      "level": 1.4338
+     },
+     {
       "type": "swing_high",
-      "level": 1.4444
+      "level": 1.44398
      },
      {
       "type": "swing_low",
-      "level": 1.4395
+      "level": 1.4421
      }
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 67,
-     "eq": 1.4389,
+     "pos_pct": 86,
+     "eq": 1.439,
      "hi": 1.4444,
-     "lo": 1.4334
+     "lo": 1.4336
     },
     "last_event": "bos_bull",
-    "price": 1.44082
+    "price": 1.44284
    },
    "H4": {
     "order_blocks": [
@@ -3162,11 +3103,11 @@
     "liquidity": [
      {
       "type": "equal_highs",
-      "level": 1.44471
+      "level": 1.44492
      },
      {
       "type": "equal_highs",
-      "level": 1.44492
+      "level": 1.44451
      },
      {
       "type": "equal_lows",
@@ -3174,7 +3115,7 @@
      },
      {
       "type": "swing_high",
-      "level": 1.43749
+      "level": 1.4444
      },
      {
       "type": "swing_low",
@@ -3182,14 +3123,14 @@
      }
     ],
     "zone": {
-     "name": "equilibrium",
-     "pos_pct": 55,
-     "eq": 1.43987,
-     "hi": 1.44923,
+     "name": "premium",
+     "pos_pct": 70,
+     "eq": 1.43933,
+     "hi": 1.44815,
      "lo": 1.4305
     },
     "last_event": "choch_bull",
-    "price": 1.44082
+    "price": 1.44284
    }
   },
   "BTCUSD": {
@@ -3204,26 +3145,40 @@
      },
      {
       "type": "bullish",
-      "top": 48582.0,
-      "bottom": 48494.0,
+      "top": 48278.0,
+      "bottom": 48212.0,
+      "mitigated": false,
+      "t": 1798663500
+     },
+     {
+      "type": "bearish",
+      "top": 48677.0,
+      "bottom": 48525.0,
       "mitigated": true,
-      "t": 1798636500
+      "t": 1798650000
      }
     ],
     "fvg": [
      {
       "type": "bullish",
-      "top": 48366.0,
-      "bottom": 47923.0,
+      "top": 48300.0,
+      "bottom": 48278.0,
       "filled": false,
-      "t": 1798606800
+      "t": 1798664400
      },
      {
       "type": "bullish",
-      "top": 48474.0,
-      "bottom": 48384.0,
+      "top": 48693.0,
+      "bottom": 48406.0,
       "filled": false,
-      "t": 1798607700
+      "t": 1798665300
+     },
+     {
+      "type": "bullish",
+      "top": 48754.0,
+      "bottom": 48692.0,
+      "filled": false,
+      "t": 1798666200
      }
     ],
     "bos": {
@@ -3233,13 +3188,13 @@
     },
     "choch": {
      "dir": "bull",
-     "level": 48913.0,
-     "t": 1798640100
+     "level": 48407.0,
+     "t": 1798665300
     },
     "liquidity": [
      {
-      "type": "equal_lows",
-      "level": 47942.0
+      "type": "equal_highs",
+      "level": 48913.0
      },
      {
       "type": "equal_lows",
@@ -3247,26 +3202,26 @@
      },
      {
       "type": "equal_lows",
-      "level": 48561.0
+      "level": 48554.0
      },
      {
       "type": "swing_high",
-      "level": 49178.0
+      "level": 48407.0
      },
      {
       "type": "swing_low",
-      "level": 48554.0
+      "level": 48171.0
      }
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 81,
-     "eq": 48414.0,
+     "pos_pct": 59,
+     "eq": 48655.0,
      "hi": 49178.0,
-     "lo": 47650.0
+     "lo": 48131.0
     },
     "last_event": "choch_bull",
-    "price": 48885.0
+    "price": 48754.0
    },
    "H1": {
     "order_blocks": [
@@ -3278,18 +3233,11 @@
       "t": 1798398000
      },
      {
-      "type": "bullish",
-      "top": 48316.0,
-      "bottom": 47834.0,
-      "mitigated": false,
-      "t": 1798599600
-     },
-     {
-      "type": "bullish",
-      "top": 48913.0,
-      "bottom": 48588.0,
+      "type": "bearish",
+      "top": 49178.0,
+      "bottom": 48554.0,
       "mitigated": true,
-      "t": 1798628400
+      "t": 1798639200
      }
     ],
     "fvg": [
@@ -3306,6 +3254,13 @@
       "bottom": 48051.0,
       "filled": false,
       "t": 1798606800
+     },
+     {
+      "type": "bullish",
+      "top": 48754.0,
+      "bottom": 48407.0,
+      "filled": false,
+      "t": 1798664400
      }
     ],
     "bos": {
@@ -3314,9 +3269,9 @@
      "t": 1798639200
     },
     "choch": {
-     "dir": "bull",
-     "level": 48387.0,
-     "t": 1798606800
+     "dir": "bear",
+     "level": 48494.0,
+     "t": 1798650000
     },
     "liquidity": [
      {
@@ -3337,18 +3292,18 @@
      },
      {
       "type": "swing_low",
-      "level": 48494.0
+      "level": 48131.0
      }
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 78,
+     "pos_pct": 69,
      "eq": 48445.0,
      "hi": 49240.0,
      "lo": 47650.0
     },
-    "last_event": "bos_bull",
-    "price": 48885.0
+    "last_event": "choch_bear",
+    "price": 48754.0
    },
    "H4": {
     "order_blocks": [
@@ -3377,6 +3332,13 @@
     "fvg": [
      {
       "type": "bullish",
+      "top": 46671.0,
+      "bottom": 45600.0,
+      "filled": false,
+      "t": 1797969600
+     },
+     {
+      "type": "bullish",
       "top": 47744.0,
       "bottom": 47222.0,
       "filled": false,
@@ -3388,13 +3350,6 @@
       "bottom": 49378.0,
       "filled": false,
       "t": 1798401600
-     },
-     {
-      "type": "bullish",
-      "top": 48484.0,
-      "bottom": 48387.0,
-      "filled": false,
-      "t": 1798603200
      }
     ],
     "bos": {
@@ -3413,12 +3368,16 @@
       "level": 47397.0
      },
      {
+      "type": "equal_highs",
+      "level": 49209.0
+     },
+     {
       "type": "equal_lows",
       "level": 47684.0
      },
      {
       "type": "swing_high",
-      "level": 49240.0
+      "level": 49178.0
      },
      {
       "type": "swing_low",
@@ -3427,35 +3386,35 @@
     ],
     "zone": {
      "name": "premium",
-     "pos_pct": 72,
+     "pos_pct": 69,
      "eq": 47549.0,
      "hi": 50654.0,
      "lo": 44444.0
     },
     "last_event": "choch_bear",
-    "price": 48885.0
+    "price": 48751.0
    }
   }
  },
  "smc_notes": {
-  "XAUUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (31% ของกรอบ) · OB ฝั่งขาย 3,562.25-3,569.40 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
-  "EURUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (12% ของกรอบ) · OB ฝั่งขาย 1.06735-1.06872 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
-  "GBPUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (15% ของกรอบ) · OB ฝั่งขาย 1.27285-1.27341 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
-  "USDJPY": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (36% ของกรอบ) · OB ฝั่งขาย 162.451-162.540 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
-  "AUDUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (10% ของกรอบ) · OB ฝั่งขาย 0.64948-0.64990 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
-  "USDCHF": "H1: เปลี่ยนโครงสร้างเป็นขึ้น (CHoCH) · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (66% ของกรอบ) · OB ฝั่งซื้อ 0.86141-0.86264 ยังไม่ถูกทดสอบ · FVG ค้าง 0 จุด",
-  "USDCAD": "H1: ทะลุโครงสร้างขึ้น (BOS) แนวโน้มขึ้นต่อ · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (67% ของกรอบ) · FVG ค้าง 0 จุด",
-  "BTCUSD": "H1: ทะลุโครงสร้างขึ้น (BOS) แนวโน้มขึ้นต่อ · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (78% ของกรอบ) · OB ฝั่งซื้อ 47,834-48,316 ยังไม่ถูกทดสอบ · FVG ค้าง 2 จุด"
+  "XAUUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (10% ของกรอบ) · OB ฝั่งขาย 3,559.40-3,566.55 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
+  "EURUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (2% ของกรอบ) · OB ฝั่งขาย 1.06735-1.06872 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
+  "GBPUSD": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (4% ของกรอบ) · OB ฝั่งขาย 1.27792-1.27961 ยังไม่ถูกทดสอบ · FVG ค้าง 2 จุด",
+  "USDJPY": "H1: หลุดโครงสร้างลง (BOS) แนวโน้มลงต่อ · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (42% ของกรอบ) · OB ฝั่งขาย 162.696-162.774 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
+  "AUDUSD": "H1: เปลี่ยนโครงสร้างเป็นลง (CHoCH) · ราคาอยู่โซนถูก (discount) ระวังไล่ขาย (4% ของกรอบ) · OB ฝั่งขาย 0.64805-0.64885 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด",
+  "USDCHF": "H1: เปลี่ยนโครงสร้างเป็นลง (CHoCH) · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (96% ของกรอบ) · OB ฝั่งซื้อ 0.86141-0.86264 ยังไม่ถูกทดสอบ · FVG ค้าง 0 จุด",
+  "USDCAD": "H1: ทะลุโครงสร้างขึ้น (BOS) แนวโน้มขึ้นต่อ · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (86% ของกรอบ) · FVG ค้าง 1 จุด",
+  "BTCUSD": "H1: เปลี่ยนโครงสร้างเป็นลง (CHoCH) · ราคาอยู่โซนแพง (premium) ระวังไล่ซื้อ (69% ของกรอบ) · OB ฝั่งขาย 50,097-50,258 ยังไม่ถูกทดสอบ · FVG ค้าง 3 จุด"
  },
  "smc_notes_en": {
-  "XAUUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (31% of range) · untested bearish OB 3,562.25-3,569.40 · 3 open FVG",
-  "EURUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (12% of range) · untested bearish OB 1.06735-1.06872 · 3 open FVG",
-  "GBPUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (15% of range) · untested bearish OB 1.27285-1.27341 · 3 open FVG",
-  "USDJPY": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (36% of range) · untested bearish OB 162.451-162.540 · 3 open FVG",
-  "AUDUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (10% of range) · untested bearish OB 0.64948-0.64990 · 3 open FVG",
-  "USDCHF": "H1: CHoCH to bullish · price in premium zone, avoid chasing buys (66% of range) · untested bullish OB 0.86141-0.86264 · 0 open FVG",
-  "USDCAD": "H1: bullish BOS, uptrend continuing · price in premium zone, avoid chasing buys (67% of range) · 0 open FVG",
-  "BTCUSD": "H1: bullish BOS, uptrend continuing · price in premium zone, avoid chasing buys (78% of range) · untested bullish OB 47,834-48,316 · 2 open FVG"
+  "XAUUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (10% of range) · untested bearish OB 3,559.40-3,566.55 · 3 open FVG",
+  "EURUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (2% of range) · untested bearish OB 1.06735-1.06872 · 3 open FVG",
+  "GBPUSD": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (4% of range) · untested bearish OB 1.27792-1.27961 · 2 open FVG",
+  "USDJPY": "H1: bearish BOS, downtrend continuing · price in discount zone, avoid chasing sells (42% of range) · untested bearish OB 162.696-162.774 · 3 open FVG",
+  "AUDUSD": "H1: CHoCH to bearish · price in discount zone, avoid chasing sells (4% of range) · untested bearish OB 0.64805-0.64885 · 3 open FVG",
+  "USDCHF": "H1: CHoCH to bearish · price in premium zone, avoid chasing buys (96% of range) · untested bullish OB 0.86141-0.86264 · 0 open FVG",
+  "USDCAD": "H1: bullish BOS, uptrend continuing · price in premium zone, avoid chasing buys (86% of range) · 1 open FVG",
+  "BTCUSD": "H1: CHoCH to bearish · price in premium zone, avoid chasing buys (69% of range) · untested bearish OB 50,097-50,258 · 3 open FVG"
  },
  "correlations": {
   "H1": {
@@ -3473,101 +3432,101 @@
    "matrix": [
     [
      1.0,
-     -0.4,
-     0.38,
-     0.41,
-     -0.19,
-     0.45,
-     -0.4,
-     -0.35,
-     0.44
-    ],
-    [
-     -0.4,
-     1.0,
-     -0.96,
-     -0.84,
-     0.39,
-     -0.51,
-     0.7,
-     0.36,
-     -0.13
-    ],
-    [
-     0.38,
-     -0.96,
-     1.0,
-     0.76,
-     -0.28,
-     0.41,
-     -0.6,
-     -0.28,
-     0.12
-    ],
-    [
-     0.41,
-     -0.84,
-     0.76,
-     1.0,
-     -0.26,
-     0.63,
-     -0.64,
-     -0.34,
-     0.26
-    ],
-    [
-     -0.19,
-     0.39,
-     -0.28,
-     -0.26,
-     1.0,
-     -0.17,
-     0.32,
-     0.11,
-     0.06
-    ],
-    [
-     0.45,
-     -0.51,
-     0.41,
-     0.63,
-     -0.17,
-     1.0,
-     -0.52,
-     -0.48,
-     0.37
-    ],
-    [
-     -0.4,
-     0.7,
-     -0.6,
-     -0.64,
-     0.32,
-     -0.52,
-     1.0,
-     0.42,
-     -0.27
-    ],
-    [
-     -0.35,
-     0.36,
-     -0.28,
-     -0.34,
-     0.11,
-     -0.48,
-     0.42,
-     1.0,
-     -0.35
-    ],
-    [
-     0.44,
-     -0.13,
-     0.12,
-     0.26,
-     0.06,
+     -0.38,
      0.37,
-     -0.27,
+     0.34,
+     -0.24,
+     0.41,
+     -0.38,
+     -0.31,
+     0.45
+    ],
+    [
+     -0.38,
+     1.0,
+     -0.97,
+     -0.87,
+     0.45,
+     -0.65,
+     0.77,
+     0.6,
+     -0.11
+    ],
+    [
+     0.37,
+     -0.97,
+     1.0,
+     0.8,
      -0.35,
+     0.54,
+     -0.68,
+     -0.5,
+     0.11
+    ],
+    [
+     0.34,
+     -0.87,
+     0.8,
+     1.0,
+     -0.31,
+     0.72,
+     -0.72,
+     -0.56,
+     0.23
+    ],
+    [
+     -0.24,
+     0.45,
+     -0.35,
+     -0.31,
+     1.0,
+     -0.27,
+     0.39,
+     0.27,
+     0.05
+    ],
+    [
+     0.41,
+     -0.65,
+     0.54,
+     0.72,
+     -0.27,
+     1.0,
+     -0.65,
+     -0.72,
+     0.31
+    ],
+    [
+     -0.38,
+     0.77,
+     -0.68,
+     -0.72,
+     0.39,
+     -0.65,
+     1.0,
+     0.63,
+     -0.22
+    ],
+    [
+     -0.31,
+     0.6,
+     -0.5,
+     -0.56,
+     0.27,
+     -0.72,
+     0.63,
+     1.0,
+     -0.25
+    ],
+    [
+     0.45,
+     -0.11,
+     0.11,
+     0.23,
+     0.05,
+     0.31,
+     -0.22,
+     -0.25,
      1.0
     ]
    ],
@@ -3589,99 +3548,99 @@
     [
      1.0,
      -0.32,
+     -0.18,
+     -0.11,
+     0.11,
      -0.19,
-     -0.12,
-     0.1,
-     -0.19,
-     0.18,
-     -0.02,
-     0.22
+     0.17,
+     -0.03,
+     0.21
     ],
     [
      -0.32,
      1.0,
-     0.31,
-     0.25,
+     0.29,
+     0.24,
      -0.21,
-     0.19,
+     0.18,
      -0.14,
-     -0.07,
-     -0.16
+     -0.06,
+     -0.15
     ],
     [
-     -0.19,
-     0.31,
+     -0.18,
+     0.29,
      1.0,
-     0.87,
+     0.88,
      -0.39,
-     0.61,
-     -0.79,
+     0.62,
+     -0.8,
      -0.7,
      0.05
     ],
     [
-     -0.12,
-     0.25,
-     0.87,
+     -0.11,
+     0.24,
+     0.88,
      1.0,
      -0.4,
      0.7,
-     -0.77,
-     -0.77,
+     -0.78,
+     -0.78,
      0.06
     ],
     [
-     0.1,
+     0.11,
      -0.21,
      -0.39,
      -0.4,
      1.0,
      -0.16,
-     0.59,
-     0.38,
+     0.58,
+     0.37,
      -0.06
     ],
     [
      -0.19,
-     0.19,
-     0.61,
+     0.18,
+     0.62,
      0.7,
      -0.16,
      1.0,
-     -0.5,
+     -0.51,
      -0.7,
      -0.06
     ],
     [
-     0.18,
+     0.17,
      -0.14,
-     -0.79,
-     -0.77,
-     0.59,
-     -0.5,
+     -0.8,
+     -0.78,
+     0.58,
+     -0.51,
      1.0,
-     0.65,
-     -0.13
+     0.66,
+     -0.12
     ],
     [
-     -0.02,
-     -0.07,
+     -0.03,
+     -0.06,
      -0.7,
-     -0.77,
-     0.38,
+     -0.78,
+     0.37,
      -0.7,
-     0.65,
+     0.66,
      1.0,
      -0.07
     ],
     [
-     0.22,
-     -0.16,
+     0.21,
+     -0.15,
      0.05,
      0.06,
      -0.06,
      -0.06,
-     -0.13,
+     -0.12,
      -0.07,
      1.0
     ]
@@ -3690,18 +3649,18 @@
   }
  },
  "correlations_notes": [
-  "H1: ทองเคลื่อนสวนทางดอลลาร์ (DXY -0.40) ดอลลาร์อ่อน ทองมักขึ้น",
-  "H1: ทองไปทางเดียวกับ AUDUSD มากที่สุด (+0.45) และสวนทาง DXY มากที่สุด (-0.40) · 50 แท่ง",
+  "H1: ทองเคลื่อนสวนทางดอลลาร์ (DXY -0.38) ดอลลาร์อ่อน ทองมักขึ้น",
+  "H1: ทองไปทางเดียวกับ BTCUSD มากที่สุด (+0.45) และสวนทาง DXY มากที่สุด (-0.38) · 50 แท่ง",
   "D1: ทองเคลื่อนสวนทางดอลลาร์ (DXY -0.32) ดอลลาร์อ่อน ทองมักขึ้น",
-  "D1: ทองไปทางเดียวกับ BTCUSD มากที่สุด (+0.22) และสวนทาง DXY มากที่สุด (-0.32) · 50 แท่ง"
+  "D1: ทองไปทางเดียวกับ BTCUSD มากที่สุด (+0.21) และสวนทาง DXY มากที่สุด (-0.32) · 50 แท่ง"
  ],
  "correlations_notes_en": [
-  "H1: gold is moving opposite the US dollar (DXY -0.40); a weaker dollar tends to lift gold",
-  "H1: gold moves most with AUDUSD (+0.45) and most against DXY (-0.40) · 50 bars",
+  "H1: gold is moving opposite the US dollar (DXY -0.38); a weaker dollar tends to lift gold",
+  "H1: gold moves most with BTCUSD (+0.45) and most against DXY (-0.38) · 50 bars",
   "D1: gold is moving opposite the US dollar (DXY -0.32); a weaker dollar tends to lift gold",
-  "D1: gold moves most with BTCUSD (+0.22) and most against DXY (-0.32) · 50 bars"
+  "D1: gold moves most with BTCUSD (+0.21) and most against DXY (-0.32) · 50 bars"
  ],
- "price_num": 3551.635,
+ "price_num": 3523.22,
  "res_nums": [
   4150.5,
   4155.5,
@@ -3744,25 +3703,25 @@
    "All 0 trades: win None%, net +0.00 USC over 0 trading day(s) · Small sample; results can change a lot, do not over-trust them",
    "Average R not available yet: older records have no SL at entry; sl will be recorded on every trade from now on"
   ],
-  "updated": "2026-12-30 22:23"
+  "updated": "2026-12-31 04:31"
  },
  "spot": {
-  "price": 3551.635,
+  "price": 3523.22,
   "src": "swissquote",
-  "updated_th": "30 ธ.ค. 2026 22:23 น. (เวลาไทย)",
-  "updated_en": "Dec 30, 2026 22:23 (Thai time)",
-  "bid": 3551.383,
-  "ask": 3551.887
+  "updated_th": "31 ธ.ค. 2026 04:31 น. (เวลาไทย)",
+  "updated_en": "Dec 31, 2026 04:31 (Thai time)",
+  "bid": 3522.968,
+  "ask": 3523.472
  },
  "accuracy": {
-  "acc_7d": 53.8,
-  "acc_30d": 50.0,
+  "acc_7d": 61.5,
+  "acc_30d": 51.0,
   "n_7d": 13,
-  "n_30d": 48,
+  "n_30d": 49,
   "horizon_minutes": 240,
   "learns": true,
   "label_th": "โมเดลเรียนรู้จากผลจริงโดยอัตโนมัติ",
   "label_en": "The model learns automatically from results",
-  "updated": "2026-12-30 22:23"
+  "updated": "2026-12-31 04:31"
  }
 }
