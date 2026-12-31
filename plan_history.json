@@ -1,48 +1,9 @@
 {
   "started_at": "2026-11-13T20:59:46.850831+07:00",
-  "updated_at": "2026-12-31T15:54:32.008864+07:00",
+  "updated_at": "2026-12-31T23:57:21.999661+07:00",
   "source_note_th": "เริ่มนับผลจากรอบนี้ ไม่มีประวัติย้อนหลัง และไม่ได้สร้างผลลัพธ์สมมติ",
   "source_note_en": "Counted from this run onward. There is no backfilled history, and no results are invented.",
-  "open": {
-    "id": "f136dc0ac97b",
-    "opened_at": "2026-12-31T15:54:32.008864+07:00",
-    "side": "sell",
-    "side_th": "ขาย",
-    "side_en": "SELL",
-    "entry": 3570.5,
-    "entry_low": 3565.6,
-    "entry_high": 3575.4,
-    "sl": 3581.7,
-    "tps": [
-      {
-        "n": 1,
-        "price": 3550.6,
-        "rr": 1.77
-      },
-      {
-        "n": 2,
-        "price": 3535.1,
-        "rr": 3.16
-      },
-      {
-        "n": 3,
-        "price": 3515.2,
-        "rr": 4.93
-      }
-    ],
-    "invalidation": 3581.7,
-    "title_th": "ขายโซน 3,565.6–3,575.4",
-    "title_en": "SELL zone 3,565.6–3,575.4",
-    "status": "open",
-    "outcome": null,
-    "r": null,
-    "reason_th": "",
-    "reason_en": "",
-    "closed_at": null,
-    "last_price": 3557.83,
-    "last_check": "2026-12-31T15:54:32.008864+07:00",
-    "reached": []
-  },
+  "open": null,
   "closed": [
     {
       "id": "d18b68861f3e",
@@ -5043,16 +5004,56 @@
       "last_price": 3557.83,
       "last_check": "2026-12-31T15:54:32.008864+07:00",
       "reached": []
+    },
+    {
+      "id": "f136dc0ac97b",
+      "opened_at": "2026-12-31T15:54:32.008864+07:00",
+      "side": "sell",
+      "side_th": "ขาย",
+      "side_en": "SELL",
+      "entry": 3570.5,
+      "entry_low": 3565.6,
+      "entry_high": 3575.4,
+      "sl": 3581.7,
+      "tps": [
+        {
+          "n": 1,
+          "price": 3550.6,
+          "rr": 1.77
+        },
+        {
+          "n": 2,
+          "price": 3535.1,
+          "rr": 3.16
+        },
+        {
+          "n": 3,
+          "price": 3515.2,
+          "rr": 4.93
+        }
+      ],
+      "invalidation": 3581.7,
+      "title_th": "ขายโซน 3,565.6–3,575.4",
+      "title_en": "SELL zone 3,565.6–3,575.4",
+      "status": "closed",
+      "outcome": "expired",
+      "r": null,
+      "reason_th": "แผนถูกแทนที่ก่อนถึงเป้าหรือ SL",
+      "reason_en": "The plan was replaced before a target or stop was hit",
+      "closed_at": "2026-12-31T23:57:21.999661+07:00",
+      "last_price": 3577.39,
+      "last_check": "2026-12-31T23:57:21.999661+07:00",
+      "reached": []
     }
   ],
   "stats": {
     "started_at": "2026-11-13T20:59:46.850831+07:00",
-    "closed": 125,
+    "closed": 126,
     "counted": 14,
     "wins": 12,
     "losses": 2,
     "cancelled": 11,
-    "expired": 100,
+    "expired": 101,
     "win_rate": 85.7,
     "avg_r": 1.88,
     "sample_small": false,
